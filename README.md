@@ -1,6 +1,6 @@
 # Padahpin’s Neopets User Lookup
 
-A custom HTML and CSS profile for myself, [Padahpin on Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin). The design turns a user lookup into a pastel alien case file, complete with a pocket companion named Jeeves and a two-panel comic.
+A custom HTML and CSS profile for myself, [Padahpin, on Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin). The design turns a user lookup into a pastel alien case file, complete with a pocket companion named Jeeves and a two-panel comic.
 
 **[Make your own lookup](docs/tutorial.md)** · [View the code](userlookup.html) · [Full-size layout](docs/layout.jpg) · [Editing notes](#editing-the-lookup)
 
