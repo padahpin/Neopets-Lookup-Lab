@@ -1,12 +1,12 @@
 # Padahpin’s Neopets User Lookup
 
-A custom HTML and CSS profile for [padahpin on Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin). The design turns a user lookup into a pastel alien case file, complete with a pocket companion named Jeeves and a two-panel comic.
+A custom HTML and CSS profile for [myself, Padahpin on Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin). The design turns a user lookup into a pastel alien case file, complete with a pocket companion named Jeeves and a two-panel comic.
 
-**[Make your own lookup](docs/tutorial.md)** · [View Padahpin’s code](userlookup.html) · [Full-size layout](docs/layout.jpg) · [Editing notes](#editing-the-lookup)
+**[Make your own lookup](docs/tutorial.md)** · [View the code](userlookup.html) · [Full-size layout](docs/layout.jpg) · [Editing notes](#editing-the-lookup)
 
 New to HTML? Follow the tutorial to make a postcard from Kreludor, choose your own colors, and style your pet panel. The [starter file](starter.html) keeps the standard Neopets sections visible.
 
-![Padahpin’s illustrated profile with Jeeves on the left and four labeled Neopets panels for pets, account details, collections, and trophies on the right.](docs/layout.jpg)
+![My illustrated profile with Jeeves on the left and four labeled Neopets panels for pets, account details, collections, and trophies on the right.](docs/layout.jpg)
 
 *The dashed boxes mark content Neopets supplies. This layout guide uses a shortened bio.*
 
@@ -28,7 +28,7 @@ The CSS hides duplicate slides from the Neopets carousel and arranges the pets i
 | Trades, Auctions, NeoFriend, and Neomail | `#a` |
 | Gallery, Shop, Neohome, and Wishlist | `#c` |
 
-To restore Padahpin’s lookup, back up the current profile text, then copy all of `userlookup.html` into the **About Me** field in the Neopets profile editor. Six links contain the username `padahpin`.
+To restore my original lookup, back up the current profile text, then copy all of `userlookup.html` into the **About Me** field in the Neopets profile editor. Six links contain the username `padahpin`.
 
 The artwork loads from Imgur and the four account icons load from Neopets.
 
