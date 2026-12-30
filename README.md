@@ -1,12 +1,12 @@
 # Neopets-Lookup-Lab
 
-I designed the background for [my Neopets profile](https://www.neopets.com/userlookup.phtml?user=padahpin) with separate windows for my pets, account information, collections and trophies. I used CSS to lock each section into place so I can add a pet or earn a trophy without having to edit the artwork.
+Check it out!! The design that I chose for [my Neopets profile](https://www.neopets.com/userlookup.phtml?user=padahpin) utilizes separate windows for my pets, account information, collections and trophies. I used CSS to lock each section into place so I can add a pet or earn a trophy without having to edit the artwork.
 
 **[View my code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
 
-[![My Opal layout for Padahpin with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
+[![My Opal layout with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
 
-*The white areas in this preview of my Opal layout show where Neopets fills in my information.*
+*The white areas in this preview show where Neopets fills in the information from your profile.*
 
 ## How the pet row works
 
@@ -36,7 +36,8 @@ The full HTML and CSS are in [userlookup.html](userlookup.html). Opening the fil
 
 ---
 
-## Make your own lookup
+## Who Let Me Teach HTML? A Neopets User Lookup Guide.
+-# Make your own lookup
 
 I kept the practice files separate from my personal lookup so you can work on your own design without having to remove my artwork, username and links first.
 
