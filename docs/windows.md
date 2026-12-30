@@ -8,26 +8,31 @@ If you open [my lookup code](../userlookup.html) and search for Gigglehuff, you 
 
 In the first lesson, you positioned the note on the postcard using `left`, `top`, `width` and `height`. We’ll use those same four measurements to fit the sections Neopets provides into the windows on a practice background, then go through what you’ll need to change for your own artwork.
 
-## 1. Try my practice background
+## 1. Measure the windows on Kreludor
 
-Open [the window mapper](../measure.html) on GitHub, select **Download raw file** and open the saved file in your browser. I included the practice background below so you can check your measurements against mine before switching to your own image.
+![A finished Kreludor lookup with a Purple Grundo overlooking the windows for pets, account details, collections and trophies.](kreludor-example.png)
 
-![Kreludor practice sheet with a wide pink pet window, aqua User Info window, yellow Collections window and lavender trophy window.](practice.png)
+I put together two views of the same layout so you can see what belongs in the artwork and what Neopets fills in for you. The names and stats in the **Finished example** are fictional. If you compare it with the [empty background](practice.png), you’ll see that the Purple Grundo and the gold frames stay in place while the pets and account information disappear.
 
-Choose **My Neopets** and drag from the top-left corner of the white area to the bottom-right corner, keeping the pink border outside your selection. You can adjust **Left**, **Top**, **Width** and **Height** individually or use the arrow keys while the picture has focus. Hold Shift as you press an arrow key to move the selection ten pixels at a time.
+Open [the window mapper](../measure.html) on GitHub, select **Download raw file** and open the saved file in your browser. Everything you need for this exercise is in that file, so you can work offline without signing in to Neopets.
 
-Here are the measurements I used for the **840 × 600** practice background.
+1. In **Finished example**, select any of the four windows to see the CSS I used to position it on the artwork. Compare the height of **My Neopets** with **Trophies** and notice how much room the pet names and stats need below the portraits.
+2. Switch to **Empty windows** and choose **My Neopets**. Drag from the top-left corner of the ivory area to the bottom-right corner, leaving the gold frame outside your selection.
+3. Compare your outline with the edges of the window. The mapper shows how far off your measurements are, so you can adjust **Left**, **Top**, **Width** and **Height** individually. With the picture selected, the arrow keys move the box one pixel at a time, or ten if you hold Shift.
+4. Switch back to **Finished example** to compare the two views. The mapper keeps your measurements as you switch, so you can return to **Empty windows** and measure User Info, Collections and Trophies the same way.
+
+Here are the measurements I used for the **920 × 1040** background.
 
 | Artwork | Neopets ID | Left | Top | Width | Height |
 | --- | --- | ---: | ---: | ---: | ---: |
-| My Neopets | `#userneopets` | 40 | 104 | 760 | 130 |
-| User Info | `#userinfo` | 40 | 282 | 366 | 128 |
-| Collections | `#usercollections` | 434 | 282 | 366 | 128 |
-| Trophies | `#usertrophies` | 40 | 458 | 760 | 104 |
+| My Neopets | `#userneopets` | 48 | 352 | 824 | 176 |
+| User Info | `#userinfo` | 48 | 600 | 392 | 180 |
+| Collections | `#usercollections` | 480 | 600 | 392 | 180 |
+| Trophies | `#usertrophies` | 48 | 852 | 824 | 132 |
 
-To check the width of the first window, add its left margin of 40 pixels to its width of 760 pixels. The right edge should land at 800, leaving the same 40 pixels on either side. You can check the bottom edge the same way by adding the height to the top position (104 + 130 = 234). If your window is a little larger, check whether you included the pink border.
+To check the width of the pet window, add its left margin of 48 pixels to its width of 824 pixels. The right edge should land at 872, leaving the same 48 pixels on either side. You can check the bottom edge the same way by adding the height to the top position (352 + 176 = 528).
 
-Once you’ve measured the remaining windows, select **Copy CSS** and save the results in a plain-text file. The mapper keeps all four measurements until you switch pictures or close the tab.
+Select **Copy CSS** and save the results in a plain-text file before you load a different image or close the tab. You’ll need those numbers for the next step.
 
 ## 2. Position the background
 
@@ -38,11 +43,11 @@ Open [practice.html](../practice.html) alongside your measurements and take a lo
 ```css
 #content {
   position: relative;
-  width: 840px;
-  min-height: 880px;
+  width: 920px;
+  min-height: 1320px;
   padding: 0;
   margin: auto;
-  background: url(https://raw.githubusercontent.com/padahpin/Neopets-Userlookup/main/docs/practice.png) no-repeat left 40px;
+  background: url(https://raw.githubusercontent.com/padahpin/Neopets-Lookup-Lab/main/docs/practice.png) no-repeat left 40px;
 }
 ```
 
@@ -57,22 +62,22 @@ The mapper measures from the top of the image, but the browser measures from the
 
 ## 3. Fit Collections into its window
 
-The Collections window starts 434 pixels from the left and 282 pixels from the top of the artwork. Adding the 40-pixel gap brings `top` to `322px`, while the left position, width and height stay the same.
+The Collections window starts 480 pixels from the left and 600 pixels from the top of the artwork. Adding the 40-pixel gap brings `top` to `640px`, while the left position, width and height stay the same.
 
 ```css
 #usercollections {
   position: absolute;
-  left: 434px;
-  top: 322px;
-  width: 366px !important;
-  height: 128px !important;
+  left: 480px;
+  top: 640px;
+  width: 392px !important;
+  height: 180px !important;
   overflow: auto;
 }
 ```
 
 In `practice.html`, I grouped `position` and `overflow` together near the top because they’re the same for all four windows. I used `!important` on the width and height to override the dimensions Neopets supplies and `overflow: auto` so visitors can scroll through the rest of a collection if it doesn’t fit.
 
-Try calculating the remaining `top` values before checking them against the practice file. In the order shown in the table, you should have **144, 322, 322 and 498**. The practice file already includes the 40-pixel gap.
+Try calculating the remaining `top` values before checking them against the practice file. In the order shown in the table, you should have **392, 640, 640 and 892**. User Info and Collections share the same `top` value because they sit side by side. The practice file already includes the 40-pixel gap.
 
 Neopets creates the HTML for Collections, so you only need to use `#usercollections` in your CSS. Adding a second `<div id="usercollections">` would give two sections the same ID and could leave you with an empty box where you expected to see your collection.
 
@@ -83,7 +88,7 @@ Neopets creates the HTML for Collections, so you only need to use `#usercollecti
 3. Measure all four windows and save the CSS before opening a copy of [the practice snippet](../practice.html) in your text editor.
 4. Upload your background to an image host and replace the address inside `url(...)` with a direct HTTPS link. Open the link in a separate tab to make sure it displays the image by itself. A file path on your computer won’t work for anyone else.
 5. Set the width of `#content` to match your image and replace the four measurements for each section with your own. Add the gap above your background to each `top` value. If you left a gap on the left as well, add that distance to each `left` value.
-6. Allow room below the artwork for Shop, Neohome and NC Mall. My practice background ends 640 pixels down the page (40 + 600), and I left another 18 pixels before starting that row at 658. With 200 pixels for the row and 22 pixels underneath it, the minimum height for `#content` comes to 880 pixels.
+6. Allow room below the artwork for Shop, Neohome and NC Mall. The Kreludor background ends 1,080 pixels down from the top of `#content` (40 + 1,040), and I left 20 pixels before starting that row at 1,100. With 200 pixels for the row and another 20 underneath, the minimum height for `#content` comes to 1,320 pixels.
 7. I hid the four standard headings in the practice CSS because I’d already included them in the artwork. If you prefer to edit the headings in CSS, remove the `display: none` rule for those headers and follow [the header exercise](tutorial.md#6-try-it-on-a-real-neopets-header). Keep the information under each heading visible.
 
 To use a font or color you liked on the postcard, copy the relevant settings into the rule for the section you want to change. For example, you can use the `font-family` and `color` from `#note h3` on a Neopets header. Copying only the settings you need leaves more of the 5,000 characters available for the rest of your lookup.
