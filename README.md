@@ -20,7 +20,7 @@ Since I already have a link to my Wishlist in **Cosmic Coordinates** alongside m
 
 ## Editing the lookup
 
-I used [Opal](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. The frame starts 40 pixels down to leave room for the page title and links, so I add 40 pixels to each measurement I take from the top of the artwork. For example, the pet window starts 341 pixels down on the frame, which puts it at `top: 381px` in my CSS.
+I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. The frame starts 40 pixels down to leave room for the page title and links, so I add 40 pixels to each measurement I take from the top of the artwork. For example, the pet window starts 341 pixels down on the frame, which puts it at `top: 381px` in my CSS.
 
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
