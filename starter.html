@@ -1,31 +1,132 @@
 <style>
-#moonpost {
-  max-width: 440px;
-  margin: 16px auto;
-  border: 2px solid #513387;
-  background-color: #f6f2ff;
-  color: #30234d;
-  font: 15px/1.5 Verdana, sans-serif;
+#postcard {
+  position: relative;
+  width: 680px;
+  height: 330px;
+  margin: 20px auto;
+  background: #fff9e9;
+  border: 6px double #422559;
+  color: #352248;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 21px;
   text-align: left;
 }
-#moonpost strong {
+#scene, #grundo, #stamp, #postmark, #address, #note, #route {
+  position: absolute;
+}
+#scene {
+  left: 12px;
+  top: 12px;
+  width: 284px;
+  height: 306px;
+  background: #29214a url(https://portal.neopets.com/images/lands/kreludor.png) center bottom;
+  text-align: center;
+}
+#scene h2 {
+  margin: 19px 0 0;
+  color: #fff5df;
+  font: italic 22px Georgia, serif;
+}
+#scene strong {
   display: block;
-  padding: 10px 16px;
-  background-color: #513387;
-  border-bottom: 4px solid #ffaecf;
-  color: #ffffff;
-  font-size: 19px;
+  color: #ffd35e;
+  font: bold 41px/48px Georgia, serif;
 }
-#moonpost p {
-  margin: 14px 16px;
+#grundo {
+  left: 47px;
+  top: 110px;
+  width: 190px;
+  border: 0;
 }
-#moonpost a {
-  color: #513387;
+#route {
+  left: 0;
+  top: 276px;
+  width: 284px;
+  background: #291847;
+  color: #fff4df;
+  font: bold 12px/30px Verdana, sans-serif;
+  letter-spacing: 3px;
+}
+#address {
+  left: 321px;
+  top: 24px;
+  width: 160px;
+  color: #75316a;
+  font: bold 13px/24px Georgia, serif;
+  letter-spacing: 1px;
+}
+#address div {
+  border-bottom: 1px solid #cdb4b0;
+}
+#stamp {
+  left: 580px;
+  top: 18px;
+  width: 80px;
+  height: 80px;
+}
+#postmark {
+  left: 499px;
+  top: 32px;
+  width: 84px;
+  height: 84px;
+  border: 3px double #733965;
+  border-radius: 50%;
+  text-align: center;
+  font: bold 11px/21px Verdana, sans-serif;
+  color: #733965;
+}
+#postmark b {
+  display: block;
+  border-top: 1px solid #733965;
+  border-bottom: 1px solid #733965;
+  margin: 0 4px;
+}
+#note {
+  left: 321px;
+  top: 129px;
+  width: 335px;
+  height: 185px;
+  overflow: auto;
+}
+#note h3 {
+  margin: 0;
+  color: #692175;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 30px;
+}
+#note p {
+  margin: 8px 0;
+}
+#note a {
+  color: #13566b;
+  font-weight: bold;
   text-decoration: underline;
 }
+#note a:hover, #note a:focus {
+  color: #a31858;
+}
 </style>
-<div id="moonpost">
-  <strong>Greetings from Kreludor!</strong>
-  <p>Hi, I'm Nova! I collect moon rocks and hunt for secret avatars.</p>
-  <p><a href="/explore.phtml">Explore Neopia</a></p>
+<div id="postcard">
+  <div id="scene">
+    <h2>Greetings from</h2>
+    <strong>KRELUDOR</strong>
+    <img id="grundo" src="https://images.neopets.com/themes/018_prpl_f65b1/rotations/1.png" alt="A Purple Grundo on Kreludor">
+    <div id="route">NEOPIAN AIR MAIL</div>
+  </div>
+  <div id="address">
+    <div>TO MY NEOFRIEND</div>
+    <div>Neopia Central</div>
+    <div>Neopia</div>
+  </div>
+  <img id="stamp" src="https://images.neopets.com/items/stamp_space_grundo.gif" alt="Purple Grundo Stamp">
+  <div id="postmark"><br><b>KRELUDOR</b> lunar post</div>
+  <div id="note">
+    <h3>I blame the Grundo.</h3>
+    <p>I came up here for one book. ONE. Apparently I collect Booktastic Books now.</p>
+    <p>How much do you think it costs to ship a bookcase to Neopia Central?</p>
+    <a href="https://www.neopets.com/moon/">Meet me on Kreludor</a>
+  </div>
 </div>
