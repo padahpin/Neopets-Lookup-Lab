@@ -122,4 +122,4 @@ Review the [Neopets lookup rules](https://classic.support.neopets.com/hc/en-us/a
 
 Before you replace your description in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy and use **Preview Lookup** to check the new layout. Try it on the smallest screen you use, since a fixed background can require sideways scrolling on a phone. Make sure you can reach the first and last pet, open your gallery and scroll all the way to the last trophy and the footer.
 
-[Back to the postcard](tutorial.md) · [Open my code](../userlookup.html) · [Back to the project](../README.md)
+[Back to the postcard](tutorial.md) · [Open my code](../userlookup.html) · [Back to my lookup](../README.md)
