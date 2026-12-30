@@ -1,60 +1,48 @@
-# Who Let Me Teach HTML? A Neopets User Lookup Guide
+# Neopets-Lookup-Lab
 
-**Neopets-Lookup-Lab**
+I’m [Padahpin](https://www.neopets.com/userlookup.phtml?user=padahpin), and this is my personal Neopets user lookup. I wanted Gigglehuff front and center, my Cosmic Mischief Faerie in User Info, and enough room to read my entire bio. Apparently, that last one was a big ask.
 
-I’ll show you how I got my pets, bio and trophies to stay where I drew the windows. We’re starting with a stamp.
+**[View my code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
 
-I wanted Gigglehuff in the middle of the window that says **MY NEOPETS**. I also wanted my bio where I could actually read it. Somewhere between measuring a pink button and figuring out why I had three Gigglehuffs, I ended up writing an HTML and CSS guide.
+[![My Opal lookup artwork with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
 
-If you’ve ever opened someone’s lookup code, changed a color, hit save and immediately regretted touching anything else, come sit by me. We’re starting with a postcard.
+*This is my artwork preview. I left the white spaces open for the information Neopets adds to the page.*
 
-**[Make the postcard](docs/tutorial.md)** · **[Build your own lookup](docs/windows.md)** · [See my code](userlookup.html) · [Visit me on Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin)
+## How the pet row works
 
-## First, I need you to move a stamp
+I have one Gigglehuff. The Neopets carousel would like to suggest otherwise.
 
-[![My Kreludor postcard with a Purple Grundo, a 25 NP stamp, a postmark and a very reasonable question about shipping a bookcase.](docs/postcard.png)](docs/tutorial.md)
+The carousel makes extra copies of each pet’s slide. I hide those copies, keep the original pet links and center each 140 px portrait above the name and stats. If I add enough pets to fill the window, the row scrolls sideways without moving the rest of my layout.
 
-[Part 1](docs/tutorial.md) walks you through the HTML that holds the message and the CSS that controls headings, fonts, size, color, spacing, borders and links. Then we move the stamp, leave the postmark alone and give the message a window of its own. You’ll also style the actual Neopets pet header without changing the rest of the page.
+## What I put in User Info
 
-I made two tools you can open in a browser. On GitHub, open the file, choose **Download raw file**, then open the downloaded HTML. You don’t need to install anything.
+My [Cosmic Mischief Faerie portrait](art/Faerie.png) sits on the left. My account details and shield sit to the right, with Trades, Auctions, Neomail and Neofriend underneath. I gave **Bio:** its own space below those four links so I can change what I write without moving everything else.
 
-| If you want to… | Open this |
+I put Gallery, Shop, Neohome and Wishlist in **Cosmic Coordinates**. One Wishlist is plenty. I’m already well aware of how many things I want.
+
+## Editing the lookup
+
+I use [Opal](art/Padahpin-Opal.png) as the wallpaper behind my [960 × 1440 frame](art/Padahpin-Lookup-06.png). I centered the frame inside `#content` and left 40 pixels above it for the page title and links. When I measure a window on the artwork, I add those 40 pixels to its `top` value.
+
+| What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
-| Change the card and see the code update while you type | [Postcard workshop](postcard.html) |
-| Start with the HTML and edit it yourself | [Postcard starter](starter.html) |
-| Draw the windows on your own background and get the CSS | [Window mapper](measure.html) |
-| Compare your measurements with mine | [Practice sheet](docs/practice.png) and [completed practice code](practice.html) |
+| Wallpaper and illustrated frame | `body` and `#content` |
+| Eight navigation buttons | `#n` |
+| Pet portraits, names and stats | `#userneopets` and `#bxlist` |
+| Faerie portrait, account details and bio | `#f`, `#userinfo` and `#b` |
+| Cosmic Coordinates | `#c` |
+| Collections and Games & Trophies | `#usercollections` and `#usertrophies` |
+| Shop, Neohome and NC Mall below the frame | `#usershop`, `#userneohome` and `#ncmall` |
 
-The workshop loads its pictures from Neopets. The mapper works offline and keeps your image on your device. Only the **code the tools give you** goes into your lookup.
+I keep the complete snippet in [userlookup.html](userlookup.html). Neopets supplies the live account information, so opening that file on its own only shows part of the design. I back up my current description before replacing it and check the 5,000-character limit in [Profile Settings](https://www.neopets.com/settings/profile/).
 
-## Next, let’s put your pets where you drew the box
+---
 
-In [Part 2](docs/windows.md), I show you how to measure the inside of a frame, line up the live Neopets sections and leave room for the parts of the page you didn’t draw. We’ll use my practice background first. Then you can load your own.
+## Make your own lookup
 
-Here’s the bit I wish someone had pointed out to me sooner. The stamp needs an HTML image tag because I put it on the card. **Neopets already put your pets on the page.** You just need to tell the browser where their section goes.
+- **[Start with the basics](docs/tutorial.md)** · Change the text, fonts and colors on a Kreludor postcard, then move the stamp. [Starter code](starter.html) · [Postcard workshop](postcard.html)
+- **[Next steps](docs/windows.md)** · Measure the windows in your own artwork and put your live Neopets sections inside them. [Window mapper](measure.html) · [Practice sheet](docs/practice.png) · [Practice code](practice.html)
 
-## How I built mine
+My personal code includes my username, links and artwork. I keep the practice files separate so you don’t accidentally send everyone to my shop.
 
-[![My Opal design preview showing the illustrated frame, eight navigation buttons, four Cosmic Coordinates icons and empty windows for Neopets content.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
-
-This is my artwork preview. Those white spaces are intentional. I can earn a trophy, change my status or add a pet without opening my art file.
-
-I use [Opal](art/Padahpin-Opal.png) behind the page and center my [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. The frame starts 40 pixels below the top of that container. I add those 40 pixels to every vertical measurement I take from the PNG. I leave the site header, navigation and footer in place.
-
-| On my lookup | What I did |
-| --- | --- |
-| My Neopets | I centered Gigglehuff’s 140 px portrait and put the name and details underneath. I hide the carousel’s duplicate slides and keep the actual pet links in a row that can scroll. |
-| User Info | I put [my Cosmic Mischief Faerie portrait](art/Faerie.png) on the left. The account fields, shield and four actions sit to the right. My **Bio:** has its own space underneath the actions. |
-| Cosmic Coordinates | I linked Gallery, Shop, Neohome and Wishlist in that order. I kept Wishlist here and removed the duplicate action from my User Info row. |
-| Collections | I kept the site’s collection images, totals and links together in the window under Cosmic Coordinates. |
-| Games & Trophies | I let this window scroll so the last trophy stays reachable. I gave Shop, Neohome and NC Mall their own row below the frame. |
-
-I keep [my personal snippet](userlookup.html) here so I have a copy of exactly what to paste. It has my username, bio and artwork in it. If you want to make your own, I’d start with the practice file. Otherwise, congratulations on your new career sending people to my shop.
-
-## Before I save
-
-I copy my current description into a separate text file. Then I open [Profile Settings](https://www.neopets.com/settings/profile/), find **Customise Your Profile**, paste the whole snippet and check the **5,000-character** counter. I use **Preview Lookup** before **Save Changes** and check again on the public page. Opening the snippet by itself can’t show what Neopets adds.
-
-I check the [Neopets rules for editable pages](https://classic.support.neopets.com/hc/en-us/articles/51202419339149-What-rules-should-I-be-aware-of-when-coding-my-Userlookup-Petlookup-and-other-editable-pages), especially the real account stats, shield, navigation and Report link. My original artwork contains an unlinked Discord invitation. Neopets restricts directing players offsite, so I’ve kept that artwork out of both teaching examples.
-
-Neopets and its site artwork belong to their respective owners. I linked the images I used for the postcard at the [end of the first lesson](docs/tutorial.md#before-you-save-anything).
+*Personal fan project. Neopets and its site artwork belong to their respective owners.*

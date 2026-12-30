@@ -1,6 +1,8 @@
-# Next steps — I drew a window. Now what?
+# Who Let Me Teach HTML?
 
 [Back to my lookup](../README.md) · [Part 1 — the postcard](tutorial.md) · **Part 2 of 2**
+
+## Next steps — I drew a window. Now what?
 
 The first time you open [my lookup code](../userlookup.html) by itself, you’re going to wonder where my Neopets went. That’s fair. I didn’t put them in the file.
 

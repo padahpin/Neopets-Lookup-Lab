@@ -1,10 +1,14 @@
-# I brought you a postcard. You’re going to move the stamp.
+# Who Let Me Teach HTML?
 
 [Back to my lookup](../README.md) · **Part 1 of 2** · [Next steps — fit the windows](windows.md)
 
-I could give you my entire lookup and tell you to change a few numbers. That sounds great until you want to move a stamp and somehow move your entire page three inches to the left.
+I’ll show you how I got my pets, bio and trophies to stay where I drew the windows. We’re starting with a stamp.
 
-So here’s my postcard from Kreludor. I picked a stamp you can actually move. You can change the message, fonts and colors, move the Grundo, and lock the whole mess to a specific spot. That last part is how I get my Neopets to show up inside my artwork.
+## I brought you a postcard. You’re going to move the stamp.
+
+I could give you my entire lookup and tell you to change a few numbers. That sounds great until you try to move a stamp and somehow move your whole page three inches to the left.
+
+On this postcard from Kreludor, you’ll change the message, fonts and colors, move the Grundo and give the note a window of its own. In the second lesson, we’ll use the same trick to put your pets inside your artwork.
 
 ![A postcard with a Purple Grundo on Kreludor, a 25 NP stamp, a circular Kreludor postmark and a note about buying too many Booktastic Books.](postcard.png)
 
