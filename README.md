@@ -1,5 +1,9 @@
 # Who Let Me Teach HTML? A Neopets User Lookup Guide
 
+**Neopets-Lookup-Lab**
+
+I’ll show you how I got my pets, bio and trophies to stay where I drew the windows. We’re starting with a stamp.
+
 I wanted Gigglehuff in the middle of the window that says **MY NEOPETS**. I also wanted my bio where I could actually read it. Somewhere between measuring a pink button and figuring out why I had three Gigglehuffs, I ended up writing an HTML and CSS guide.
 
 If you’ve ever opened someone’s lookup code, changed a color, hit save and immediately regretted touching anything else, come sit by me. We’re starting with a postcard.
