@@ -37,7 +37,7 @@ The full HTML and CSS are in [userlookup.html](userlookup.html). Opening the fil
 ---
 
 ## Who Let Me Teach HTML? A Neopets User Lookup Guide.
--# Make your own lookup
+### Make your own lookup
 
 I kept the practice files separate from my personal lookup so you can work on your own design without having to remove my artwork, username and links first.
 
