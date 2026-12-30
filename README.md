@@ -14,7 +14,7 @@ I wanted Gigglehuff centered in the **My Neopets** window with enough room for t
 
 ## What I put in User Info
 
-My [Cosmic Mischief Faerie portrait](art/Faerie.png) takes up the left side of the window, leaving room for my account details, shield and bio on the right. I gave my bio its own space below the links for Trades, Auctions, Neomail and Neofriend so the **Bio:** label stays visible when you scroll through the account details above it.
+My [Cosmic Mischief Faerie](art/Faerie.png) portrait takes up the left side of the window, leaving room for my account details, shield and bio on the right. I gave my bio its own space below the links for Trades, Auctions, Neomail and Neofriend so the **Bio:** label stays visible when you scroll through the account details above it.
 
 Since I already have a link to my Wishlist in **Cosmic Coordinates** alongside my Gallery, Shop and Neohome, I removed the duplicate from User Info.
 
