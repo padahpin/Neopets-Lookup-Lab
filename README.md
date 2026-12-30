@@ -1,28 +1,26 @@
 # Neopets-Lookup-Lab
 
-I’m [Padahpin](https://www.neopets.com/userlookup.phtml?user=padahpin), and this is my personal Neopets user lookup. I wanted Gigglehuff front and center, my Cosmic Mischief Faerie in User Info, and enough room to read my entire bio. Apparently, that last one was a big ask.
+I designed the background for [my Neopets profile](https://www.neopets.com/userlookup.phtml?user=padahpin) with separate windows for my pets, account information, collections and trophies. I used CSS to lock each section into place so I can add a pet or earn a trophy without having to edit the artwork.
 
 **[View my code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
 
-[![My Opal lookup artwork with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
+[![My Opal layout for Padahpin with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
 
-*This is my artwork preview. I left the white spaces open for the information Neopets adds to the page.*
+*The white areas in this preview of my Opal layout show where Neopets fills in my information.*
 
 ## How the pet row works
 
-I have one Gigglehuff. The Neopets carousel would like to suggest otherwise.
-
-The carousel makes extra copies of each pet’s slide. I hide those copies, keep the original pet links and center each 140 px portrait above the name and stats. If I add enough pets to fill the window, the row scrolls sideways without moving the rest of my layout.
+I wanted Gigglehuff centered in the **My Neopets** window with enough room for the name and stats directly underneath. To keep the portraits at 140 pixels wide as I add more pets, I set the row to scroll sideways once it fills the window. I also hid the duplicate entries Neopets uses to loop through the carousel so each pet appears only once.
 
 ## What I put in User Info
 
-My [Cosmic Mischief Faerie portrait](art/Faerie.png) sits on the left. My account details and shield sit to the right, with Trades, Auctions, Neomail and Neofriend underneath. I gave **Bio:** its own space below those four links so I can change what I write without moving everything else.
+My [Cosmic Mischief Faerie portrait](art/Faerie.png) takes up the left side of the window, leaving room for my account details, shield and bio on the right. I gave my bio its own space below the links for Trades, Auctions, Neomail and Neofriend so the **Bio:** label stays visible when you scroll through the account details above it.
 
-I put Gallery, Shop, Neohome and Wishlist in **Cosmic Coordinates**. One Wishlist is plenty. I’m already well aware of how many things I want.
+Since I already have a link to my Wishlist in **Cosmic Coordinates** alongside my Gallery, Shop and Neohome, I removed the duplicate from User Info.
 
 ## Editing the lookup
 
-I use [Opal](art/Padahpin-Opal.png) as the wallpaper behind my [960 × 1440 frame](art/Padahpin-Lookup-06.png). I centered the frame inside `#content` and left 40 pixels above it for the page title and links. When I measure a window on the artwork, I add those 40 pixels to its `top` value.
+I used [Opal](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. The frame starts 40 pixels down to leave room for the page title and links, so I add 40 pixels to each measurement I take from the top of the artwork. For example, the pet window starts 341 pixels down on the frame, which puts it at `top: 381px` in my CSS.
 
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
@@ -34,15 +32,15 @@ I use [Opal](art/Padahpin-Opal.png) as the wallpaper behind my [960 × 1440 fram
 | Collections and Games & Trophies | `#usercollections` and `#usertrophies` |
 | Shop, Neohome and NC Mall below the frame | `#usershop`, `#userneohome` and `#ncmall` |
 
-I keep the complete snippet in [userlookup.html](userlookup.html). Neopets supplies the live account information, so opening that file on its own only shows part of the design. I back up my current description before replacing it and check the 5,000-character limit in [Profile Settings](https://www.neopets.com/settings/profile/).
+The full HTML and CSS are in [userlookup.html](userlookup.html). Opening the file on its own gives you a partial preview because Neopets supplies the account information. Before replacing anything in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy of your current description and check that your changes fit within the 5,000-character limit.
 
 ---
 
 ## Make your own lookup
 
-- **[Start with the basics](docs/tutorial.md)** · Change the text, fonts and colors on a Kreludor postcard, then move the stamp. [Starter code](starter.html) · [Postcard workshop](postcard.html)
-- **[Next steps](docs/windows.md)** · Measure the windows in your own artwork and put your live Neopets sections inside them. [Window mapper](measure.html) · [Practice sheet](docs/practice.png) · [Practice code](practice.html)
+I kept the practice files separate from my personal lookup so you can work on your own design without having to remove my artwork, username and links first.
 
-My personal code includes my username, links and artwork. I keep the practice files separate so you don’t accidentally send everyone to my shop.
+- **[Start with the basics](docs/tutorial.md)** — Use the [starter code](starter.html) or the [postcard workshop](postcard.html) to edit the heading and message on a postcard from Kreludor, change the fonts and colors, and position the stamp.
+- **[Next steps](docs/windows.md)** — Use the [window mapper](measure.html) to measure the openings on the [practice sheet](docs/practice.png), then adapt the [practice code](practice.html) to fit your pets, account details, collections and trophies into your own background.
 
 *Personal fan project. Neopets and its site artwork belong to their respective owners.*
