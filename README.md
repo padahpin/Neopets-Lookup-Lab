@@ -2,7 +2,7 @@
 
 Check this out!! The design that I chose for my [Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin) profile utilizes separate windows for my pets, account information, collections and trophies. I used CSS to lock each section into place so I can add a pet or earn a trophy without having to edit the artwork.
 
-**[View my code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
+**[View my lookup code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Shops](shops/) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
 
 [![My Opal layout with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
 
@@ -44,6 +44,16 @@ I keep the CSS at the top of [userlookup.html](userlookup.html) and my bio on th
 Opening the file on its own gives you a partial preview because Neopets supplies the account information. Before replacing anything in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy of your current description.
 
 I thought I had 61 characters to spare. Neopets counted 4,939 when I pasted my code and 5,505 after formatting it for the database. I shortened the CSS so I could keep my entire bio. Leave yourself some room under the 5,000-character limit, especially if you’re adding links or pictures.
+
+---
+
+## Shops
+
+I gave Gidget her own shop in Neopia Central!! I called it **N.O.P.E.** because “Do we know what half of this stuff does?” was a perfectly reasonable question to ask before handing her the keys.
+
+[Come see Neopian Oddities & Peculiar Exports](shops/) · [Grab my shop code](shops/nope/shop.html)
+
+Next up is my Gallery, and then I finally get to do **PET PAGES!!!**
 
 ---
 
