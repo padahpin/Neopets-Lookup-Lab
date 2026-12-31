@@ -18,6 +18,10 @@ My [Cosmic Mischief Faerie](art/Faerie.png) portrait takes up the left side of t
 
 My Gallery, Shop, Neohome and Wishlist each have a spot in **Cosmic Coordinates**. I hid the extra Wishlist link in User Info and the separate Shop and Neohome previews. I also made room for my NC albums along the right side of **Collections**.
 
+## Games & Trophies
+
+I didn’t beat Punchbag Bob just to have his trophy disappear behind the “Thanks for visiting!” sign. I put **Games Played** at the top of the window and gave each category its own heading. As I earn more trophies, they wrap onto new rows with their names underneath. Scroll inside the white window to see the rest.
+
 ## Editing the lookup
 
 I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. I figured the giant **PADAHPIN** across my banner was probably enough, so I hid the extra heading and the little question mark above it.
@@ -27,13 +31,12 @@ There are two places in my CSS where you’ll see 40 pixels. I use `padding-top`
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
 | Wallpaper and illustrated frame | `body` and `#content` |
-| [Pop-Punk Paint Brush cursor](https://i.imgur.com/W9xhYuc.png) | `cursor` in `body`. I set the click point to `1 1` so I can click with the pink tip. |
 | Eight navigation buttons | `#n` |
 | Pet portraits, names and stats | `#userneopets` and `#bxlist` |
 | Faerie portrait, account details and bio | `#f`, `#userinfo` and `#b` |
 | Cosmic Coordinates | `#c` for all four links and `#c img` for the icons |
 | Collections and NC albums | `#usercollections` and `#ncmall` |
-| Games & Trophies | `#usertrophies` |
+| Games & Trophies | `#usertrophies` for the scrollable window and `.trophy_cell` for each award |
 | Hidden Shop and Neohome previews | `#usershop` and `#userneohome` |
 
 I keep the CSS at the top of [userlookup.html](userlookup.html) and my bio on the very last line. If all I want to change is what comes after **Bio:**, I can scroll straight to the bottom.
