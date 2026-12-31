@@ -41,6 +41,8 @@ The first 656 pixels of my museum include the sign, Fidget and the start of **Th
 
 That last pixel is [Extend.png](mine/art/Extend.png). I repeat it down the middle of the page as the collection grows. That way I can add another row without stretching the Mona Lisa or moving Fidget off his bench.
 
+When I tried to save the gallery, Neopets flagged `background-clip` and `form`. I used margins to leave 696 pixels above that little strip for the controls and the top of the museum, then 243 below it for the bottom. I used `#content .tablestyle table` to reach the category and item tables. I checked my empty gallery and a preview with 20 items side by side with the originals. Even the tools at Fidget’s feet stayed put.
+
 | What I’m changing | Where I put it |
 | --- | --- |
 | The purple strip above the museum | `.content div.tablestyle` keeps the owner, report link and gallery controls together. |
