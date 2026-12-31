@@ -10,17 +10,17 @@ Check this out!! The design that I chose for my [Neopets](https://www.neopets.co
 
 ## How the pet row works
 
-I wanted Gigglehuff centered in the **My Neopets** window with enough room for the name and stats directly underneath. To keep the portraits at 140 pixels wide as I add more pets, I set the row to scroll sideways once it fills the window. I also hid the duplicate entries Neopets uses to loop through the carousel so each pet appears only once.
+I wanted Gigglehuff centered in the **My Neopets** window with enough room for the name and stats directly underneath. I kept the Neopets carousel and set the portrait to 140 pixels wide by 90 pixels tall. The picture fills that space without stretching, so a little of the background gets cropped off the top and bottom.
 
 ## What I put in User Info
 
 My [Cosmic Mischief Faerie](art/Faerie.png) portrait takes up the left side of the window, leaving room for my account details, shield and bio on the right. I gave my bio its own space below the links for Trades, Auctions, Neomail and Neofriend so the **Bio:** label stays visible when you scroll through the account details above it.
 
-Since I already have a link to my Wishlist in **Cosmic Coordinates** alongside my Gallery, Shop and Neohome, I removed the duplicate from User Info.
+I moved the Wishlist link from User Info into the fourth spot in **Cosmic Coordinates**, right beside my Gallery, Shop and Neohome.
 
 ## Editing the lookup
 
-I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. The frame starts 40 pixels down to leave room for the page title and links, so I add 40 pixels to each measurement I take from the top of the artwork. For example, the pet window starts 341 pixels down on the frame, which puts it at `top: 381px` in my CSS.
+I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. I left 40 pixels above the frame for the page title and links. The second row of my CSS grid starts right at the top of the frame, so I can use the measurements from my artwork as margins. For example, the pet window starts 341 pixels down and 48 pixels from the left, which gives me `margin:341px 0 0 48px` in `#userneopets`.
 
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
@@ -28,7 +28,7 @@ I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper an
 | Eight navigation buttons | `#n` |
 | Pet portraits, names and stats | `#userneopets` and `#bxlist` |
 | Faerie portrait, account details and bio | `#f`, `#userinfo` and `#b` |
-| Cosmic Coordinates | `#c` |
+| Cosmic Coordinates | `#c` for Gallery, Shop and Neohome, and the `wishlist` selectors under `#userinfo` |
 | Collections and Games & Trophies | `#usercollections` and `#usertrophies` |
 | Shop, Neohome and NC Mall below the frame | `#usershop`, `#userneohome` and `#ncmall` |
 

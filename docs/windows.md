@@ -36,7 +36,7 @@ Select **Copy CSS** and save the results in a plain-text file before you load a 
 
 ## 2. Position the background
 
-On the postcard, the browser measured the stamp’s position from the corner of `#postcard`. For my lookup, I used `#content`, the part of the Neopets page that holds the profile, as the starting point for both the background and the sections that sit over it.
+On the postcard, the browser measured the stamp’s position from the corner of `#postcard`. For the practice lookup, I used `#content`, the part of the Neopets page that holds the profile, as the starting point for both the background and the sections that sit over it.
 
 Open [practice.html](../practice.html) alongside your measurements and take a look at the first rule.
 
@@ -97,7 +97,9 @@ To use a font or color you liked on the postcard, copy the relevant settings int
 
 I used the [960 × 1440 frame](../art/Padahpin-Lookup-06.png) for these measurements because the wider [Opal preview](../art/Padahpin-Opal-Preview.png) includes wallpaper on both sides. Measuring from the edge of that preview would put every section too far to the right.
 
-| What I measured on the frame | Image position | CSS position after my 40 px gap | Usable size |
+The practice file uses `left` and `top`, while my personal lookup uses CSS Grid. I left the same 40 pixels above the artwork in the first row of the grid. Since the second row starts where the frame begins, I can use the image measurements directly as margins. For **My Neopets**, `margin:341px 0 0 48px` puts the window 341 pixels below the top of the frame, or 381 pixels below the top of `#content`.
+
+| What I measured on the frame | Image position | Position within `#content` | Usable size |
 | --- | --- | --- | --- |
 | My Neopets | 48, 341 | 48, 381 | 864 × 154 |
 | Collections | 310, 1060 | 310, 1100 | 604 × 130 |
@@ -105,7 +107,7 @@ I used the [960 × 1440 frame](../art/Padahpin-Lookup-06.png) for these measurem
 
 For **User Info**, I placed my portrait on the left and used `#userinfo` for the account details and shield on the right. My bio sits below them in a separate `#b` block so I can edit the text after **Bio:** without changing the position of my shield.
 
-In **My Neopets**, I hid the duplicate slides from the carousel and kept each pet’s original link, with the name and stats below the portrait. I adjusted the margins on `#bxlist img` to fit Gigglehuff. If the top of your pet’s customization gets cut off, try removing the negative margins and allowing more height for the row.
+In **My Neopets**, I kept the carousel and used `object-fit: cover` on `#bxlist img` to fit Gigglehuff above the name and stats. If you’d like to see the whole square portrait, try `object-fit: contain` and compare how much space you have on either side of your pet.
 
 ## 6. Check your lookup before saving
 
