@@ -32,7 +32,11 @@ Of all the places for the little camera on my wallpaper to land, it picked my sh
 
 I wanted **Report shop** to look like a button. Neopets already has the link and the confirmation window, so I styled `#bsp-report-btn` in pink and gave it a turquoise highlight when you hover over it or tab to it.
 
-I still have a white box above the copyright line. It’s 1,080 pixels wide and my entire shop is only 960! Neopets wouldn’t save my last attempt to get rid of it, so I put the version that saved back in [shop.html](nope/shop.html). I’m keeping my purple header and Gidget is staying exactly where she is.
+### That white box above the copyright line
+
+I went looking for a problem with the bottom of my shop and ended up at the in-stream video. Of course I did. The box measured 1,080 pixels across and my entire shop is only 960!
+
+I found both `#nl-instream-video` and `.nl-instream-video` in [SunnyNeo’s shop layouts](https://sunnyneo.com/shoplayouts.php). My [in-stream version](nope/instream.html) collapses that space, including any video in it. I kept my purple header, the Report shop button and the copyright links. I’ve checked this one in a local mockup. [shop.html](nope/shop.html) is still the copy I know saved on Neopets.
 
 ### Why Gidget had a white box around her
 
