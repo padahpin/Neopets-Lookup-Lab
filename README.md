@@ -2,7 +2,7 @@
 
 Check this out!! The design that I chose for my [Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin) profile utilizes separate windows for my pets, account information, collections and trophies. I used CSS to lock each section into place so I can add a pet or earn a trophy without having to edit the artwork.
 
-**[View my lookup code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Shops](shops/) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
+**[View my lookup code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Shops](shops/) · [Gallery](gallery/) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
 
 [![My Opal layout with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
 
@@ -53,7 +53,17 @@ I gave Gidget her own shop in Neopia Central!! I called it **N.O.P.E.** because 
 
 [Come see Neopian Oddities & Peculiar Exports](shops/) · [Grab my shop code](shops/nope/shop.html)
 
-Next up is my Gallery, and then I finally get to do **PET PAGES!!!**
+---
+
+## Gallery
+
+How much do I want for the alien Mona Lisa? Ohhhh no, that one’s **M.I.N.E.**
+
+I put Fidget in charge of my **Museum of Intergalactic & Neopian Eccentricities**. He’s got a winged hourglass, a robot in pieces and very specific instructions about feeding the exhibits.
+
+[Come see my gallery](gallery/) · [Preview the layout](gallery/mine/preview.png)
+
+Next up, **PET PAGES!!!**
 
 ---
 
