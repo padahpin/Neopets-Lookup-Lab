@@ -26,6 +26,14 @@ For Gidget’s speech bubble, I used `padding:66px 0 0 100px`. The first number 
 
 I left the shop management buttons out of the artwork visitors see. Neopets already gives me those when I’m working on my shop.
 
+### I lost the N in N.O.P.E.
+
+Of all the places for the little camera on my wallpaper to land, it picked my shop name. I gave `.bsp-header` a dark purple background, changed the title to white and used turquoise for the link back to my lookup.
+
+I wanted **Report shop** to look like a button. Neopets already has the link and the confirmation window, so I styled `#bsp-report-btn` in pink and gave it a turquoise highlight when you hover over it or tab to it.
+
+I also had a white rectangle just above the copyright line. My shop is 960 pixels wide and that rectangle was 1,080. I’m trying a transparent background on the two likely containers above the footer. I left the space and its contents alone. I still need to check that part on Neopets.
+
 ### Why Gidget had a white box around her
 
 I had **Transparent** checked. I also had a second copy of Gidget in my HTML, and that one was using `753.gif`. The checkbox only changes the shopkeeper Neopets puts on the page. I used `t_753.gif` for the one I put behind the counter.
