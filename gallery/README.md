@@ -29,6 +29,12 @@ If you’d like to see what else Fidget has to say, download the repository from
 
 I gave Fidget five greetings. Pick one, then try **Empty**, **1 row** or **5 rows** to see how much room the collection takes up. I used numbered stars so I could count the items across each row. **Copy Gallery Description** copies the code with your chosen greeting and leaves the sample items and preview controls behind.
 
+## Where did I get 28 closing brackets?
+
+I counted seven opening brackets and somehow ended up with 28 closing ones. How much HTML did I think Fidget needed to say two lines?! Neopets highlighted all 21 of the extra `>` symbols in my CSS. I’d used them to select things like the table directly inside `#content`.
+
+I changed that selector to `#content table`, which also picks up the little tables inside the big one. I used `#content table table` to give those their own spacing and let them size themselves. Can you imagine scrolling through 940 pixels of sidebar just to get past my active pet?
+
 ## Why I have a picture that’s one pixel tall
 
 The first 656 pixels of my museum include the sign, Fidget and the start of **The Collection**. The bottom 243 include my “Thanks for visiting!” sign. That adds up to 899 pixels. My original drawing is 900.
@@ -37,7 +43,7 @@ That last pixel is [Extend.png](mine/art/Extend.png). I repeat it down the middl
 
 | What I’m changing | Where I put it |
 | --- | --- |
-| The purple strip above the museum | `.content>div.tablestyle` keeps the owner, report link and gallery controls together. |
+| The purple strip above the museum | `.content div.tablestyle` keeps the owner, report link and gallery controls together. |
 | The speech bubble | `#mine` gives me 218 pixels across and two lines of text. |
 | Category names | `.content td.tablestyle` holds the category links. I let long names wrap inside their column. |
 | Item borders | `.itemimg` has a lavender border that turns turquoise when I hover over it. |
