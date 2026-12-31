@@ -2,57 +2,48 @@
 
 ## N.O.P.E. · Neopian Oddities & Peculiar Exports
 
-> Do we know what half of this stuff does?  
-> **N.O.P.E.**
+If you open the original artwork, you’ll see a row of buttons under Gidget’s name that I left out of the finished layout. When I’m in my shop, I have links to my stock, till and sales history. You wouldn’t see those same links if you came to buy something, so I let Neopets handle that menu.
 
-I wanted the shelves behind Gidget to stay full even if I sold the very last thing in my shop, so I stocked them with some of my own artwork. Everything you can actually buy is under **The Goods**. That’s where Neopets puts my stock, prices and the search bar.
+[Shop Description code](nope/shop.html) · [Full-size preview](nope/preview.png) · [Shop artwork](nope/art/) · [Back to my user lookup](../README.md)
 
-**[My Shop Description code](nope/shop.html)** · [Full-size preview](nope/preview.png) · [My artwork](nope/art/) · [Back to my lookup](../README.md)
+[![Gidget at the counter with the search bar and stock under The Goods.](nope/preview.png)](nope/preview.png)
 
-[![Gidget behind the counter at N.O.P.E. with the search box, a Candychan, 5/6 Lemon Swirl Usul Cake and Boots With The Fir under The Goods.](nope/preview.png)](nope/preview.png)
+## Setting up my shop
 
-### Using my shop layout
+Save a copy of your current shop description first. Open [shop.html](nope/shop.html), select **Copy raw file** and paste the code into **Shop Description** under **Create/Edit Your Shop**.
 
-Make a copy of your current description first. Open [shop.html](nope/shop.html), click **Copy raw file** and paste it into **Shop Description** under **Create/Edit Your Shop**.
+I put Gidget’s greeting, picture and name on the very last line so I can change any of the three without searching through the CSS.
 
-I like having my bio right at the bottom of my userlookup code where I can find it, so I did the same thing with Gidget’s information. Her greeting, picture and name are all on the **very last line**.
-
-| What to find | What to change |
+| If you’re changing… | What I used for Gidget |
 | --- | --- |
-| `#talk` | Type your greeting here. I used `<br>` where I wanted each line to end and `<b>` around N.O.P.E. to make it bigger and purple. |
-| `#keeper` | Change the image address and the name in `alt`. I sized Gidget to 216 × 216 pixels so her wing clears the nameplate. |
-| `#plate` | Replace Gidget with the name you want on the counter. |
+| The greeting | `#talk` contains the text. I used `<br>` to put **N.O.P.E.** on its own line and `#talk b` to change the size and color. |
+| The shopkeeper | `#keeper` contains the image link. Gidget’s picture is 216 × 216 pixels. If you change the picture, update the name in `alt` as well. |
+| The name on the counter | `#plate` contains the name you see under her picture. |
 
-**I had Transparent checked and still had a white box around Gidget.** That setting only changes the picture Neopets puts on the page. Since I added her to the artwork using `#keeper`, I had to change `753.gif` to `t_753.gif` in my code too.
+I had **Transparent** selected on Neopets and still ended up with a white box around Gidget. I’d included her picture directly in the HTML, so I had to change the file I was using from `753.gif` to `t_753.gif` too.
 
-### Houston, we have a breakage.....
+For the speech bubble I used `padding:66px 0 0 100px` on `#talk div`. The 66 pixels move the wording down. The text is centered, so adding 100 pixels of padding on the left shifts the center 50 pixels to the right.
 
-I had six items in my shop and a 30-pixel strip of [my wallpaper](../art/Padahpin-Opal.png) running right through the search bar. If you’re trying to line up your own artwork, this is the bit that made the difference for me.
+## Fixing the gap behind the search bar
 
-`#goods` leaves 65 pixels for the heading. **`#goods div`** controls how much of the picture shows behind the search area. I changed that one from 115 to 205 pixels and the frame joined back up without moving the search bar or my stock.
+When I had six items in my shop, I could see a strip of [my wallpaper](../art/Padahpin-Opal.png) about 30 pixels high running right through the search bar.
 
-| My artwork | How I used it |
+There are two heights in the CSS for **The Goods**. Increasing the height of `#goods` pushes the stock down. I needed the search bar and the items to stay where they were, so I left `#goods` at 65 pixels and changed the height of `#goods div` from 115 to 205 pixels. That extended the background behind the search bar and closed the gap.
+
+| File | How I lined it up |
 | --- | --- |
-| [Top.png](nope/art/Top.png) | I used the first 440 pixels for Gidget’s counter and picked it back up at pixel 500 for **The Goods**. I skipped the row of buttons since Neopets already gives me a menu for my stock, till and sales history. |
-| [Extend.png](nope/art/Extend.png) | I repeat this one-pixel strip behind the search box, featured items and stock. |
-| [Bottom.png](nope/art/Bottom.png) | I left 44 pixels under the stock so the page links clear my “Thanks for visiting!” sign. |
+| [Top.png](nope/art/Top.png) | I used the first 440 pixels for the counter. The background for **The Goods** starts at pixel 500, which skips the row of buttons in the artwork. |
+| [Extend.png](nope/art/Extend.png) | This strip is 960 pixels wide and one pixel high. It repeats down the sides of the search area, featured items and stock. |
+| [Bottom.png](nope/art/Bottom.png) | I left 44 pixels below the stock for the bottom of the frame so the page links clear the sign. |
 
-<details>
-<summary><strong>My shop wouldn’t save and I still had 1,655 characters left.</strong></summary>
+## What I changed in the shop CSS
 
-My editor allows 4,000 characters, so I was well under the limit. If you’re borrowing CSS from your userlookup like I did, check **Customising your shop** in the shop editor. I had to take out `position`, `margin`, `display`, `max-width`, `border-radius` and `gap`.
+I could save “Under Construction” in my shop description, but when I pasted the code in, Neopets wouldn’t save it. I still had 1,655 characters left and the error didn’t say which part it rejected. If you’re adapting a layout from your user lookup, check **Customising your shop** in the shop editor first. It lists restrictions on `position`, `margin`, `display`, `max-width`, `border-radius` and `gap`.
 
-To line up the speech bubble, I used `padding:66px 0 0 100px` on `#talk div`. That moves the greeting down 66 pixels. Since I centered the text, adding 100 pixels of space on the left moves it 50 pixels to the right.
+One of the cameras on my wallpaper was directly behind my shop name and made it hard to read. I gave `.bsp-header` a dark purple background with white lettering and styled the existing **Report shop** link as a pink button using `#bsp-report-btn`.
 
-</details>
-
-<details>
-<summary><strong>Changing the colors and getting rid of the white box above the footer</strong></summary>
-
-The little camera on my wallpaper landed right under the N in N.O.P.E. I could barely read my own shop name, so I gave `.bsp-header` a dark purple background and changed the lettering to white. I used `#bsp-report-btn` to turn the existing **Report shop** link into a pink button.
+The white box that showed up above the footer was 1,080 pixels wide and my shop was only 960. It turned out to be the in-stream video area. I closed up that space with `#nl-instream-video` and `.nl-instream-video`. The copyright and footer links are still in place.
 
 Under **The Goods**, I used `.bsp-item` for the item cards, `.bsp-item:hover` for the turquoise highlight and `.bsp-item__price` for the NP amount.
 
-That white box above the copyright was 1,080 pixels wide. My entire shop is only 960, so I was looking in the wrong place. It was the in-stream video area. I found `#nl-instream-video` and `.nl-instream-video` in [SunnyNeo’s shop layouts](https://sunnyneo.com/shoplayouts.php) and used those two selectors to close up the space without touching the footer links.
-
-</details>
+[SunnyNeo’s shop layouts](https://sunnyneo.com/shoplayouts.php) · [My gallery layout](../gallery/)

@@ -1,70 +1,58 @@
-# M.I.N.E. • Museum of Intergalactic & Neopian Eccentricities
+# M.I.N.E. · Museum of Intergalactic & Neopian Eccentricities
 
-I had two exhibits on display, a Starry Grundo working on a little robot and this lovely message right in the middle of my gallery.
+I had Fidget’s greeting in the speech bubble and a second copy of it going right across his nameplate. When I got his name where I wanted it, his greeting disappeared from the bubble. If you’re using my gallery layout, you’ll need the message in two places even though you only see it once.
 
-> Not finding any gallery items that are owned by padahpin.
+**[Gallery Description code](mine/gallery.html)** · [Full-size preview](mine/preview.png) · [Gallery artwork](mine/art/) · [Back to my lookup](../README.md)
 
-I hadn’t actually put anything in there yet!! I used the alien Mona Lisa from my [Gallery button](../art/Cosmic-Coordinates/Cosmic-Gallery.png) for exhibit 001 and the winged hourglass from my 100-piece sticker pack for 002. Both are part of my artwork, so they’ll stay right where they are no matter how many times I rearrange **The Collection**.
+[![Fidget between exhibits 001 and 002, with the collection window below the workbench.](mine/preview.png)](mine/preview.png)
 
-**[My Gallery Description code](mine/gallery.html)** · [Full-size preview](mine/preview.png) · [My artwork](mine/art/) · [Back to my lookup](../README.md)
+## Where I put Fidget’s name and greeting
 
-[![Fidget working on his robot between exhibits 001 and 002, with the empty Collection window below the workbench.](mine/preview.png)](mine/preview.png)
+I selected the **Starry Grundo** as my gallery keeper on Neopets, named him **Fidget** and checked **Transparent**. That’s where his picture comes from. In [my shop](../shops/) I had to include the link to Gidget’s picture in the code.
 
-## Setting up the gallery
+1. Save a copy of your current gallery description and keeper message.
+2. In the **keeper message** field, enter `Please don't feed the exhibits. Even if they ask.`
+3. Open [gallery.html](mine/gallery.html), select **Copy raw file** and paste the entire thing into **Gallery Description**. Save both fields together.
 
-I put Gidget’s picture directly into [my shop code](../shops/). For Fidget, I used the gallery keeper settings on Neopets, so you won’t find a link to his picture in the HTML.
+Neopets adds “Fidget says” and his message underneath his picture. I hid that line so I could put his name on the counter and his greeting above him. Both are on the last line of the description.
 
-1. Save a copy of your current gallery description.
-2. Choose the Starry Grundo, name him **Fidget** and check **Transparent**.
-3. In the keeper message field, enter `Please don't feed the exhibits. Even if they ask.`
-4. Open [gallery.html](mine/gallery.html), click **Copy raw file** and paste it into **Gallery Description**. Save both fields together.
+```html
+<div id="badge">Fidget</div><div id="mine">Please don't feed the exhibits.<br><b>Even if they ask.</b></div>
+```
 
-**Leave the greeting in both places.** I originally had “Fidget says…” and his entire message running across that little nameplate. When I cleared the keeper message, his name was exactly where I wanted it and I’d lost the greeting in the bubble too.
+I have 108 pixels for his name in `#badge` and 218 for his greeting in `#mine`. The `<br>` moves “Even if they ask.” to the second line and `#mine b` makes it purple. If you change what he says, update the plain text in the keeper message field too.
 
-What finally worked was hiding the line Neopets adds under his picture and giving his name (`#badge`) and greeting (`#mine`) their own spots on the last line of my code.
+## Trying a different greeting
 
-## Changing what Fidget says
+I included five greetings in [the gallery preview](mine/copy.html). From the top of this repository, select **Code → Download ZIP**, unzip the folder and open **gallery/mine/copy.html** in your browser.
 
-I included five greetings in the [offline preview](mine/copy.html). Download the repository from **Code → Download ZIP**, unzip it and open **gallery/mine/copy.html** in your browser. Keep the folders together so the preview can find the artwork.
+Choose a greeting and use the pink **Copy keeper message** button first. Once you’ve pasted that into its field, use the turquoise **Copy Gallery Description** button for the matching code. You can also switch between **Empty**, **1 row** and **5 rows** to see how the frame fits around the items.
 
-Pick a greeting and use the **pink button** to copy the keeper message. Paste that into its field before you use the **turquoise button** to copy the matching Gallery Description.
+## Fitting the artwork around my collection
 
-You can also switch between **Empty**, **1 row** and **5 rows**. I used numbered stars to see how everything would line up before I had any items in there.
+Exhibits 001 and 002 are part of the artwork. I used the same alien Mona Lisa for 001 and for the [Gallery button on my lookup](../art/Cosmic-Coordinates/Cosmic-Gallery.png). Anything I add to my gallery on Neopets shows up below **The Collection**.
 
-## How I fit the collection into the artwork
+My shop and gallery both have a file named `Extend.png`. The one I use here is **800 pixels wide**. The one in the shop folder is 960.
 
-If you’ve downloaded both layouts, double-check which **Extend.png** you’re using. My shop is 960 pixels wide and my gallery is 800. Both files are one pixel tall, and I gave them the exact same name.
-
-| Gallery artwork | Where it goes |
+| File | Measurements I used |
 | --- | --- |
-| [Top.png](mine/art/Top.png) | The first 656 pixels include both exhibits, Fidget and the top of **The Collection**. |
-| [Extend.png](mine/art/Extend.png) | I repeat this strip down the sides for as many rows as I need. |
-| [Bottom.png](mine/art/Bottom.png) | The last 243 pixels finish off the frame. I left 59 pixels below the items so the quantities clear the sign. |
+| [Top.png](mine/art/Top.png) | Fidget’s 150 × 150 picture starts 325 pixels from the left and 181 pixels down from the top. I added 40 pixels for the strip above the artwork and the space underneath it. That’s how I got 696 pixels for the top margin on `#content` even though the image is only 656 pixels tall. |
+| [Extend.png](mine/art/Extend.png) | This strip is one pixel tall. It repeats down the sides as I add more rows to my collection. |
+| [Bottom.png](mine/art/Bottom.png) | The bottom of the frame is 243 pixels tall. I left 59 pixels below the last row so the quantities stay above the sign. |
 
-<details>
-<summary><strong>Where I measured from and what to change in the CSS</strong></summary>
+## Changing the colors and spacing
 
-I wanted to keep the tools by Fidget’s feet and the little robot he’s working on. His whole 150 × 150 picture fits over the shadow on the workbench when I measure 325 pixels over and 181 pixels down from the top left corner of the artwork.
-
-I allowed another 40 pixels for the purple strip above the museum and the gap underneath it. That’s why the top margin on `#content` is 696 pixels even though the top image is only 656.
-
-| What I’m changing | Where I look |
+| What you want to change | Where to find it in [my CSS](mine/gallery.html) |
 | --- | --- |
-| Owner and report links | `.content div.tablestyle` |
-| Fidget’s name | `#badge` gives me 108 pixels across. |
-| His greeting | `#mine` gives me 218 pixels. I put a `<br>` before “Even if they ask.” and made that line purple with `#mine b`. |
-| Category names | `.content td.tablestyle` lets longer names wrap inside their column. |
-| Item borders | `.itemimg` is lavender and `.itemimg:hover` changes it to turquoise. |
+| The strip with my gallery name, owner and report links | `.content div.tablestyle` and `.content .nav_link` |
+| Category boxes and longer category names | `.content td.tablestyle` for the boxes and `.content td.tablestyle span` for wrapping the names |
+| The lavender border around each item | `.itemimg` |
+| The turquoise border when you move your mouse over an item | `.itemimg:hover` |
 
-</details>
+## Why Neopets wouldn’t save my gallery
 
-<details>
-<summary><strong>What I changed when Neopets wouldn’t save my gallery</strong></summary>
+The first error said I had an unequal number of `<` and `>` characters. The extra `>` characters were in my CSS. I changed selectors like `#content>table` to `#content table`. That also affected the tables inside it, so I used `#content table table` to reset their height and spacing.
 
-I counted seven opening brackets and 28 closing brackets in the version Neopets rejected. All 21 extras were in my CSS. If you get the same error, check your selectors before you start pulling apart your HTML.
+The next error specifically listed `background-clip` and `form`. I used margins to line up the three pieces of artwork and `#content .tablestyle table` to size the tables for the categories and items.
 
-I changed `#content>table` to `#content table` and used `#content table table` to reset the height and spacing on the smaller tables inside it. The next error named `background-clip` and `form`, so I used margins to line up the artwork and `#content .tablestyle table` to style the categories and items.
-
-I used [SunnyNeo’s sample gallery](https://www.sunnyneo.com/galleryexamples.php?id=21) to check the tables. If only one category looks different, I’d check its theme first. [Jellyneo’s gallery guide](https://www.jellyneo.net/?go=galleries) shows where to find those settings.
-
-</details>
+[SunnyNeo’s sample gallery](https://www.sunnyneo.com/galleryexamples.php?id=21) shows how the tables are arranged. If the layout changes when you switch to a particular category, check the theme for that category in [Jellyneo’s gallery guide](https://www.jellyneo.net/?go=galleries).

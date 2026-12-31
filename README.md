@@ -49,35 +49,35 @@ I thought I had 61 characters to spare. Neopets counted 4,939 when I pasted my c
 
 ## Shops
 
-I had to Padahfy my little corner of Neopia Central too!! If you look on the bottom shelf to the left of Gidget, you’ll see three little versions of me, including my Neopets faerie.
+I used the same wallpaper for my shop and my user lookup. The frame around **The Goods** is in three pieces so I can restock my shop without having to resize the artwork. The middle piece is only one pixel tall and repeats down both sides for as many rows as I need.
 
-[N.O.P.E. · Neopian Oddities & Peculiar Exports](shops/) · [Grab my shop code](shops/nope/shop.html)
+[N.O.P.E. · Neopian Oddities & Peculiar Exports](shops/) · [Shop code](shops/nope/shop.html) · [Preview](shops/nope/preview.png)
 
 ---
 
 ## Gallery
 
-If you’ve clicked on the Gallery button in **Cosmic Coordinates**, you’ve already seen exhibit 001. I gave that little alien Mona Lisa a much bigger frame in **M.I.N.E.**, my Museum of Intergalactic & Neopian Eccentricities.
+Fidget is the Starry Grundo I chose to look after my gallery. His picture comes from Neopets, so you won’t see an image link for him in the code like you will for Gidget in my shop. I’ve included my gallery keeper settings and the two places I had to enter his greeting to get it to show up in the speech bubble.
 
-[Come see my gallery](gallery/) · [Preview the layout](gallery/mine/preview.png)
+[M.I.N.E. · Museum of Intergalactic & Neopian Eccentricities](gallery/) · [Gallery code](gallery/mine/gallery.html) · [Preview](gallery/mine/preview.png)
 
 ---
 
 ## Pet Pages
 
-I FINALLY get to do **PET PAGES!!!** Pipsquitch called dibs on Player 1, so I gave him his very own arcade. If you’re wondering how a JubJub works a joystick and pushes the buttons at the same time, I’ll let him explain that one.
+I wanted each of my Neopets to have a webpage that fit their personality. Pipsquitch has his arcade, Zorbitelle is working on a field guide to Neopia for Nytharan travelers and Gigglehuff has his own set of house rules for game night.
 
-Zorbitelle packed a paint brush for her trip to the Rainbow Pool. Gigglehuff’s kitchen is on fire and he’s more concerned with whether or not Pipsquitch is cheating.
+You can go from one Petpage to the next by clicking on either of the other pets’ names at the top of the page.
 
-[See all three Petpages and their code](petpages/) · [Pipsquitch](petpages/pipsquitch/preview.png) · [Zorbitelle](petpages/zorbitelle/preview.png) · [Gigglehuff](petpages/gigglehuff/preview.png)
+[Petpage code and editing instructions](petpages/) · [Pipsquitch](petpages/pipsquitch/preview.png) · [Zorbitelle](petpages/zorbitelle/preview.png) · [Gigglehuff](petpages/gigglehuff/preview.png)
 
 ## Pet Lookups
 
-Of course I had to Padahfy the page you land on when you click **My Lookup** too!! I gave Pipsquitch a Player 1 pass, Zorbitelle a ticket with a ringed planet on the stub and Gigglehuff a handful of cards. I left the stats up to Neopets.
+When you click on one of my Neopets from my user lookup, you’ll see their **Pet Lookup**. I made a matching lookup for each Petpage, so there are two sets of code for each pet. The lookup goes in **Pet Description** and the Petpage goes in **Edit Neopet Homepage**.
 
-[See the three Pet Lookups and their code](petlookups/) · [Pipsquitch](petlookups/pipsquitch/preview.png) · [Zorbitelle](petlookups/zorbitelle/preview.png) · [Gigglehuff](petlookups/gigglehuff/preview.png)
+[Pet Lookup code and editing instructions](petlookups/) · [Pipsquitch](petlookups/pipsquitch/preview.png) · [Zorbitelle](petlookups/zorbitelle/preview.png) · [Gigglehuff](petlookups/gigglehuff/preview.png)
 
-To switch between all six, I use **Code → Download ZIP**, unzip the folder and open [pets.html](pets.html) in my browser. I can change the wording, check the links and copy just the code for the pet I’m working on.
+I included all six layouts in [pets.html](pets.html) so you can edit the wording and check the links before copying the code. From the top of this repository, select **Code → Download ZIP**, unzip the folder and open **pets.html** in your browser.
 
 ---
 

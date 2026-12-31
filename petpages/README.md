@@ -1,6 +1,6 @@
 # Pet Pages
 
-I’d like to know how many arcade tokens Pipsquitch has stashed in his fur. Gigglehuff can hear him coming down the hall and somehow I’m still the one paying for the games.
+I started with Pipsquitch’s arcade. I wanted you to be able to click on any of the three games and play it. Since all three cabinets are part of the same picture, I measured each one and put a link over it. I used the same idea for the places in Zorbitelle’s field guide and Gigglehuff’s daily rounds.
 
 | [Pipsquitch](pipsquitch/preview.png) | [Zorbitelle](zorbitelle/preview.png) | [Gigglehuff](gigglehuff/preview.png) |
 | :---: | :---: | :---: |
@@ -10,42 +10,39 @@ I’d like to know how many arcade tokens Pipsquitch has stashed in his fur. Gig
 
 [Pet Lookups](../petlookups/) · [Back to the Lab](../README.md)
 
-## Where I put the code
+## Editing a Petpage
 
-I open **Edit Neopet Homepage** and click **Edit** under the pet I want. I keep a copy of the old page before I replace anything. For the code above, I open the file on GitHub, choose **Copy raw file**, paste the whole thing into the homepage editor and check **Preview Changes**.
+On Neopets, I go to **Edit Neopet Homepage** and select **Edit** under the pet whose page I’m working on. If you’re changing the page with your pet’s portrait and stats, you’ll want the [Pet Lookup instructions](../petlookups/) instead.
 
-The pink **My Lookup** button takes me to that pet’s picture and stats. The orange **Padahpin** button takes me to my own lookup. The two in the middle take me straight to the other Petpages. I put [N.O.P.E.](../shops/) and [M.I.N.E.](../gallery/) on the end.
+Save a copy of your existing page first. To use one of the pages above as it is, open **Petpage code** under the preview, choose **Copy raw file** and paste it into the homepage editor. Use **Preview Changes** to check the fit before saving.
 
-## Pipsquitch • Player 1
+If you want to change the wording first, I’ve included [the editor I use for all three pages](../pets.html).
 
-I wanted to click on Pipsquitch flying through the air after that Doughnutfruit and go straight to Hasee Bounce. I also really didn’t want to upload twelve separate pictures for one Petpage.
+1. From the top of this repository, select **Code → Download ZIP**. Unzip the folder and open **pets.html** in your browser.
+2. Choose a pet, select **Petpage** and open **Edit the intro and captions**.
+3. Use **Fit** to see the whole page or **100%** to check the lettering. Clicking a picture in the preview shows you where the link goes without opening Neopets.
+4. Select **Copy Petpage code** to paste it into the homepage editor. Use **Save .txt** to keep a copy of your changes before you close or refresh the preview.
 
-I used one 960 × 1,335 PNG for his arcade. Each cabinet gets its own link in `#pqgames`. I made the link 233 pixels tall so you can click the screen, the joystick or the **PLAY** button. I just wanted to play Hasee Bounce without underlining an entire paragraph about a Doughnutfruit, so I moved the caption outside the link.
+## How I linked the pictures
 
-| Cabinet | Game guide | Game ID |
-| --- | --- | --- |
-| Pink | [Meerca Chase II](https://www.jellyneo.net/?go=meerca_chase_2) | 500 |
-| Turquoise | [Turmac Roll, HTML5](https://www.jellyneo.net/?go=turmac_roll) | 1392 |
-| Yellow | [Hasee Bounce, HTML5](https://www.jellyneo.net/?go=hasee_bounce) | 1393 |
+I only needed one picture for each Petpage in addition to the Opal wallpaper I already had on my user lookup. The signatures and conversations are part of the artwork. I can change the two paragraphs in `#pqabout` and all three captions in `#pqgames` without uploading another image.
 
-I linked the guides here so I can find the game IDs again. The cabinets on his Petpage go to Neopets. The chat with Jeeves is part of the picture. I don’t think he’s getting that skateboard back.
+| Petpage | Left | Middle | Right |
+| --- | --- | --- | --- |
+| Pipsquitch | [Meerca Chase II](https://www.jellyneo.net/?go=meerca_chase_2) | [Turmac Roll](https://www.jellyneo.net/?go=turmac_roll) | [Hasee Bounce](https://www.jellyneo.net/?go=hasee_bounce) |
+| Zorbitelle | Rainbow Pool | Kreludor | Grundos Cafe |
+| Gigglehuff | Food Club | Cheat! | Stock Market |
 
-## Zorbitelle • Interplanetary Explorer
+The links in Pipsquitch’s row here go to the Jellyneo game guides. On his Petpage the cabinets open the games on Neopets. I used game ID `500` for Meerca Chase II and the HTML5 versions of Turmac Roll (`1392`) and Hasee Bounce (`1393`).
 
-I asked Zorbitelle to put together a field guide to Neopia for visitors from Nythara. I’m going to have to be a little more specific next time. I asked for a recommendation from Grundos Cafe and she came home with a passenger.
+Pipsquitch’s artwork is 960 × 1,335 pixels and each cabinet link is 233 pixels tall. Zorbitelle’s and Gigglehuff’s pages are both 960 × 1,321. Their links are 201 pixels tall.
 
-Click the postcards to visit the **Rainbow Pool**, **Kreludor** and **Grundos Cafe**. I gave her travel log a little more room than Pipsquitch’s intro. Her whole page is 960 × 1,321 pixels, so I measured the postcards against her frame before I moved the links.
+When I first tried to click on a game, the entire caption underneath it was underlined. I moved the closing `</a>` up so the link ends at the bottom of the picture. Each caption has its own `<span>` under the link. That’s why I can center just those three captions and leave the paragraphs above them aligned to the left.
 
-## Gigglehuff • This Is Fine
+## The buttons across the top
 
-Go count the aces in Gigglehuff’s hand. I’ll wait.
+**My Lookup** goes to that pet’s stats and **Padahpin** goes to my user lookup. If you’re on Pipsquitch’s page and click **Zorbitelle**, you’ll go straight to her field guide. The other pets’ names work the same way. [N.O.P.E.](../shops/) opens my shop and [M.I.N.E.](../gallery/) opens my gallery.
 
-I put **Food Club**, **Cheat!** and the **Stock Market** under his daily rounds. His pictures line up with Zorbitelle’s, so I could keep the same measurements for both sets of links. The 201 pixels above each caption are clickable, right down to the little arrow on the label.
+The lettering on Pipsquitch’s buttons looked too high on my phone. When I checked what Neopets had saved, part of my `font` rule had been replaced with `-blocked-`. I set `font-family`, `font-size`, `font-weight` and `line-height` separately on all three Petpages.
 
-## How I check the fit
-
-From the main repository I choose **Code → Download ZIP**, unzip it and open [pets.html](../pets.html) in a browser. I pick a name, choose **Petpage** and open **Edit the intro and captions**. I use **Fit** for the whole page and **100%** to check the buttons. Clicking a picture in the preview shows me the address without opening Neopets.
-
-I caught a problem with Pipsquitch’s buttons on my phone. Neopets had replaced the size and line height in my `font` rule with `-blocked-`. I split the font family, size, weight and line height into separate declarations on all three pages. If you’re moving the lettering, look for `#pqnav a`. The 10 pixels above the text, 20 pixels of line height and 6 pixels below it add up to the 36 pixels I drew for each button.
-
-I keep the two intro paragraphs in `#pqabout` and the three captions in `#pqgames`. The signatures and conversations are in the PNGs. **Copy Petpage code** gives me just the HTML and CSS. If I’ve been editing, I use **Save .txt** before closing the preview.
+Each button is 36 pixels tall. In `#pqnav a` I used 10 pixels of padding above the lettering, a 20-pixel line height and 6 pixels below it. If you need to lower the text another pixel, change the padding to 11 above and 5 below. That keeps the rest of the page in place.

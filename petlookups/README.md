@@ -1,6 +1,6 @@
 # Pet Lookups
 
-I gave all three of my pets their own Petpages and then clicked **My Lookup**. Ohhhh, so I’m doing SIX of these!!
+I wanted each pet’s lookup to match their Petpage. For Pipsquitch, I put the Player 1 artwork above his name and left his portrait, owner information and stats where Neopets already had them. That way, when I change what he’s wearing, I don’t have to update the artwork too.
 
 | [Pipsquitch](pipsquitch/preview.png) | [Zorbitelle](zorbitelle/preview.png) | [Gigglehuff](gigglehuff/preview.png) |
 | :---: | :---: | :---: |
@@ -10,30 +10,38 @@ I gave all three of my pets their own Petpages and then clicked **My Lookup**. O
 
 [Pet Pages](../petpages/) · [Back to the Lab](../README.md)
 
-## Where this one goes
+## Which code goes in Pet Description?
 
-I use **Pet Description** for the page with the pet’s portrait, owner and stats. I select the pet first, save a copy of the existing description and paste the matching lookup code. On GitHub, **Copy raw file** gets the whole snippet. If I’m editing the arcade, the field guide or game night, I want [Edit Neopet Homepage](../petpages/) instead.
+Choose the pet you’re editing on Neopets and save a copy of their current **Pet Description**. Open **Lookup code** under the matching preview above, choose **Copy raw file** and paste it into **Pet Description**. The **Without images** version keeps the colors, borders and links and uses a text link for **My PetPage**.
 
-I left the numbers blank in my previews. Neopets supplies the stats and current portrait. If I change Zorbitelle’s outfit, the picture in her Neopet box can change while she’s still wearing her gold cloak across the top.
+I left the numbers blank in the previews because Neopets fills in your pet’s stats. You won’t need to update the code every time your pet gains a level.
 
-## What goes where
+## How the lookups and Petpages connect
 
-I kept the Opal wallpaper from my user lookup. Each pet gets three more pictures. The filenames make a lot more sense once you know where I put them.
+If you click **Zorbitelle** under Pipsquitch’s description, you’ll get Zorbitelle’s lookup. Click **My PetPage** on her lookup and you’ll get her field guide. I kept the sibling links on the [Petpages](../petpages/) separate so you can also go straight from the arcade to the field guide.
 
-| File | Where I used it |
+## Changing the artwork
+
+I used my Opal wallpaper on all three lookups. These are the other three files I used for Pipsquitch. Zorbitelle and Gigglehuff each have their own set in their artwork folders.
+
+| Pipsquitch’s files | Where I used them |
 | --- | --- |
-| `Pass.png` | The 760 × 184 banner above the pet’s name. I left 198 pixels at the top of `td.content` for it. |
-| `Trim.png` | The little decorations on either side of the headings. I centered the strip so the title still has room in a narrower box. |
-| `Petpage.png` | The **My PetPage** button beside the description. That’s the one that takes you to the pet’s homepage. |
+| [Pipsquitch-Pass.png](pipsquitch/art/Pipsquitch-Pass.png) | The banner above his name is 760 × 184 pixels. I left 198 pixels at the top of `td.content` to allow 7 pixels above and below it. |
+| [Pipsquitch-Trim.png](pipsquitch/art/Pipsquitch-Trim.png) | The 840 × 32 strip is centered behind the section headings. Centering it keeps the space for the title in the middle, even when the boxes are different widths. |
+| [Pipsquitch-Petpage.png](pipsquitch/art/Pipsquitch-Petpage.png) | This is the **My PetPage** button. The picture for his [full arcade page](../petpages/pipsquitch/art/Pipsquitch-Open.png) is in the Petpages folder. |
 
-I carried Pipsquitch’s arcade into the headings with little pixel invaders. Gigglehuff got the card suits. I’m still trying to figure out who let him deal.
+[Zorbitelle’s artwork](zorbitelle/art/) · [Gigglehuff’s artwork](gigglehuff/art/)
 
-The two names under the description take you to the other pets’ **lookups**. If I’m comparing Battledome stats, I’d like to get there without a detour through Food Club.
+## What I had to change for the lookups
 
-Pipsquitch’s Petpage saved just fine. His lookup gave me the big red **Oops!** over `border-radius` and `max-width`. I squared off the boxes on all three lookups and gave the description 53% of the available width. If there’s no room beside it for the **My PetPage** button, the button drops underneath.
+Pipsquitch’s Petpage saved just fine. When I went to save his lookup, Neopets flagged `border-radius` and `max-width`. I removed both from all three lookups.
 
-## Trying it on
+I gave the description (`.story`) 53% of the available width and left 275 pixels for the button (`.go`). If the two won’t fit side by side, the button moves underneath the description. The sibling links (`.kin`) stay below both.
 
-I download the repository with **Code → Download ZIP**, unzip it and open [pets.html](../pets.html). I pick a pet, select **Pet Lookup**, then use **Edit the description**. I can turn off the images if I just want the colors, borders and links. **Save .txt** keeps my changes when I close the file.
+## Editing the description offline
 
-My preview uses local copies of the pictures. I check the live portrait, owner, stats, Petpet, trophies, navigation and Report link on Neopets before I’m happy with the fit.
+From the top of this repository, choose **Code → Download ZIP**, unzip the folder and open [pets.html](../pets.html) in your browser. Select a pet, choose **Pet Lookup** and open **Edit the description**. Check **Use the version without images** to compare the two layouts.
+
+Select **Copy Pet Lookup code** for Neopets. To keep your changes, use **Save .txt** before you close or refresh the preview.
+
+The preview uses local copies of the pictures. When you check your lookup on Neopets, make sure you can still see your pet’s current portrait, owner, stats, Petpet and trophies and get to the navigation and **Report** link.
