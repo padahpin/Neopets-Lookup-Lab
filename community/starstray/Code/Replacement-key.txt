@@ -1,0 +1,17 @@
+Replace every YOURUSERNAME with your public Neopets username.
+Replace every YOURPET with the exact name of your featured pet.
+Keep the same spelling in all five layouts.
+
+The badge uses a single image tag. It does not need either name.
+The artwork links are filled in. These are the files I used.
+
+https://i.imgur.com/FSzNhJx.png   Open-Frames/User-Lookup.png
+https://i.imgur.com/T9wK1At.png   Artwork/Pet-Lookup.png
+https://i.imgur.com/Uc8s8Yl.png   Open-Frames/Petpage.png
+https://i.imgur.com/FnLVZZr.png   Artwork/Shop.png
+https://i.imgur.com/03yLeTE.png   Artwork/Gallery.png
+https://i.imgur.com/zkbG6tc.png   Artwork/Opal-Sky.png
+https://i.imgur.com/V9FJUXr.png   Artwork/Icons/Pin.png
+https://i.imgur.com/xsQiLS7.png   Starstray-Badge.png
+
+Simple layouts use no custom artwork. Both Petpages use your Neopets portrait by default.

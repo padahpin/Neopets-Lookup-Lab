@@ -1,0 +1,22 @@
+<style>
+body{background:#eadffd}
+#main{background-color:#f9f5ff}
+.content .contentModuleTable{border:3px solid #150f29;border-spacing:0;background:#ff7ccb}
+.content .contentModuleHeader,.content .contentModuleHeaderAlt{background:#69f5ef;color:#211339;text-align:center;font-weight:bold;font-size:14px;line-height:25px;border-bottom:2px solid #150f29}
+.content .contentModuleHeaderAlt{background:#ffe68b}
+.content .contentModuleContent{background:#fffafd;color:#301748}
+.content .contentModuleContent a,.content .contentModuleHeader a,.content .contentModuleHeaderAlt a{color:#60208c}
+#ss{background:#32113f;color:#fff6dd;text-align:center;border:3px solid #100622;padding:9px 1%;font-family:Verdana,Arial,sans-serif;font-size:14px;line-height:21px}
+#ss .st{color:#69f5ef;font-size:24px;line-height:34px;font-weight:bold}
+#ss table{width:100%;table-layout:fixed;border-spacing:4px}
+#ss td{vertical-align:middle;background:#fffafd;border:2px solid #110822;border-top:4px solid #69f5ef;padding:12px 2%;color:#301748;font-size:14px;line-height:21px;text-align:center;font-family:Arial,sans-serif}
+#ss b{color:#652479;font-size:17px}
+#ss .snav td{border-top:2px solid #fff6f8;border-bottom:4px solid #140822;padding:6px 0;line-height:17px}
+#ss .snav a{font-weight:bold;font-size:13px;color:#200b2d!important;text-decoration:none}
+#ss .snav a:hover{text-decoration:underline}
+#ss .snav .s0{background:#ff7ccb}
+#ss .snav .s2{background:#ffe68b}
+#ss .snav .s3{background:#baffdf}
+#ss .snav .s4{background:#d2baff}
+</style>
+<div id="ss"><div class="st">&#9733; My Neopet &#9733;</div><table class="snav"><tr><td class="s0"><a href="https://www.neopets.com/userlookup.phtml?user=YOURUSERNAME">Owner</a></td><td class="s2"><a href="https://www.neopets.com/~YOURPET">My PetPage</a></td><td class="s3"><a href="https://www.neopets.com/browseshop.phtml?owner=YOURUSERNAME">Shop</a></td><td class="s4"><a href="https://www.neopets.com/gallery/index.phtml?gu=YOURUSERNAME">Gallery</a></td></tr></table><table><tr><td><b>YOURPET</b><br>You can find my favorites and my story on my Petpage.</td></tr></table><div>YOURPET &nbsp;&#9733;&nbsp; My owner, YOURUSERNAME, is a Starstray of The CMDnest.</div></div>

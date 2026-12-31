@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'unsafe-inline'; img-src data: file: 'self'; script-src 'self' file: 'unsafe-inline'; frame-src 'self' file: about:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Starstray Studio · Represent The Nest</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header><div class="bar shell">
+<div class="brand"><img id="logo" alt=""><div><strong>Starstray Studio</strong><div>REPRESENT THE NEST</div></div></div>
+<div class="drafts"><button id="open">Open draft</button><button id="save">Save draft</button><input id="import" type="file" accept=".json,application/json" hidden></div>
+</div></header>
+<div class="shell">
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<nav id="tabs" aria-label="Choose a layout"></nav>
+<main>
+<aside>
+<div class="pad">
+<div id="eyebrow">MEMBER KIT</div><h1 id="title"></h1>
+<div id="versions" role="group" aria-label="Layout style"><button id="art">Illustrated</button><button id="plain">Simple</button></div>
+<p id="intro"></p>
+<div id="who">
+<div class="pair"><label>Username<input autocomplete="off" spellcheck="false" placeholder="Neopets username" id="user" maxlength="20"></label><label>Featured pet<input autocomplete="off" spellcheck="false" id="pet" placeholder="Pet name" maxlength="20"></label></div>
+<p class="hint">These names set the links on all five pages.</p>
+</div>
+<div id="badgeOptions" hidden>
+<label>Badge width<select id="badgeSize"><option value="150">Small · 150 px</option><option value="240" selected>Medium · 240 px</option><option value="340">Large · 340 px</option></select></label>
+<button id="badgeFile">Download badge PNG</button>
+</div>
+<div id="submit"><div id="actions"><button id="copy">Copy code</button><button id="txt">Save TXT</button></div>
+<p id="issue" role="status"></p><small id="count"></small></div>
+<details id="codeBox"><summary>View copyable code</summary><textarea id="snippet" aria-label="Code for Neopets" rows="7" readonly spellcheck="false"></textarea><p class="hint">Click in the box to select just the code.</p></details>
+<div id="contentBox"><h2>Wording</h2><div id="fields"></div></div>
+<details id="images"><summary>Image links &amp; PNGs</summary><p class="hint">The preview uses your local artwork. Changing an address affects only the code you copy.</p><div id="links"></div><button id="defaults">Restore supplied image links</button></details>
+</div>
+<div class="destination"><strong id="dest"></strong><p id="where"></p></div>
+</aside>
+<section aria-label="Preview" id="screen">
+<div id="toolbar"><div><span class="light"></span><strong id="mode"></strong></div><div id="zoom"><button id="fit" aria-pressed="true">Fit</button><button id="actual" aria-pressed="false">100%</button></div></div>
+<div id="info" aria-live="polite"></div>
+<div id="stage"><div id="dim"><iframe title="Offline layout preview" id="preview" sandbox="allow-same-origin" referrerpolicy="no-referrer"></iframe></div></div>
+<div class="foot" id="tip"></div>
+</section>
+</main>
+<footer>Starstray of The CMDnest <span>✦</span> Keep a copy of your current code before replacing anything. Save a draft to keep your edits.</footer>
+</div>
+<script src="art.js"></script>
+<script src="flexible.js"></script>
+<script src="frames.js"></script>
+<script src="fixtures.js"></script>
+<script src="kit.js"></script>
+<script src="studio.js"></script>
+</body></html>

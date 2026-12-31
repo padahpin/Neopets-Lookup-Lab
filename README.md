@@ -81,6 +81,16 @@ I included all six layouts in [pets.html](pets.html) so you can edit the wording
 
 ---
 
+## Community Layouts
+
+### [Starstray · Represent The Nest](community/starstray/)
+
+I made a matching User Lookup, Pet Lookup, Petpage, Shop and Gallery for my fellow Starstrays. If you’d rather keep your own lookup, you can still represent The Nest with [the Starstray badge](community/starstray/#just-the-badge).
+
+[Download the Starstray kit](https://github.com/padahpin/Neopets-Lookup-Lab/releases/download/starstray-v1.0.0/Starstray-Represent-The-Nest-v1.0.0.zip) · [See what goes where](community/starstray/#where-the-code-goes)
+
+---
+
 ## Who Let Me Teach HTML? - A Neopets User Lookup Guide.
 ### Make your own lookup
 
