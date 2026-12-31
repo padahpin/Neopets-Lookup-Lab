@@ -12,7 +12,7 @@ I’d like to know how many arcade tokens Pipsquitch has stashed in his fur. Gig
 
 I keep a copy of the current page before I edit anything. Open [petpage.html](pipsquitch/petpage.html), choose **Copy raw file**, then go to **Edit Neopet Homepage** and click **Edit** under Pipsquitch. I paste the whole thing into his homepage editor and use **Preview Changes** before saving. [SunnyNeo’s Petpages guide](https://www.sunnyneo.com/petpages.php) shows where to find that editor.
 
-The pink **My Lookup** button goes to Pipsquitch’s pet lookup. The orange **Padahpin** button takes you to mine. Gigglehuff and Zorbitelle have their own buttons, and I put [N.O.P.E.](../shops/) and [M.I.N.E.](../gallery/) on the end.
+I wanted to be able to go straight from one pet’s page to the next. The yellow **Gigglehuff** and green **Zorbitelle** buttons take you to their Petpages. **My Lookup** still takes you to Pipsquitch’s lookup and **Padahpin** takes you to mine. I put [N.O.P.E.](../shops/) and [M.I.N.E.](../gallery/) on the end.
 
 ### How do I get three games out of one picture?
 
