@@ -10,7 +10,7 @@ Check this out!! The design that I chose for my [Neopets](https://www.neopets.co
 
 ## How the pet row works
 
-I wanted Gigglehuff front and center in **My Neopets**. The carousel makes extra copies of each pet so it can loop, which is great until you have a whole row of Gigglehuffs. I hid the copies and centered the original entries, with a 140-pixel-wide portrait and four lines underneath for the name, gender and species, age, and level.
+I wanted my pets front and center in **My Neopets**. The carousel makes extra copies of each pet so it can loop, which is great until you have a whole row of Gigglehuffs. I hid the copies and centered the original entries, with a 140-pixel-wide portrait and four lines underneath for the name, gender and species, age, and level.
 
 ## What I put in User Info
 
