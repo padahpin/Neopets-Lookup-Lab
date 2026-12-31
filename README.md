@@ -49,17 +49,15 @@ I thought I had 61 characters to spare. Neopets counted 4,939 when I pasted my c
 
 ## Shops
 
-I gave Gidget her own shop in Neopia Central!! I called it **N.O.P.E.** because “Do we know what half of this stuff does?” was a perfectly reasonable question to ask before handing her the keys.
+I had to Padahfy my little corner of Neopia Central too!! If you look on the bottom shelf to the left of Gidget, you’ll see three little versions of me, including my Neopets faerie.
 
-[Come see Neopian Oddities & Peculiar Exports](shops/) · [Grab my shop code](shops/nope/shop.html)
+[N.O.P.E. · Neopian Oddities & Peculiar Exports](shops/) · [Grab my shop code](shops/nope/shop.html)
 
 ---
 
 ## Gallery
 
-How much do I want for the alien Mona Lisa? Ohhhh no, that one’s **M.I.N.E.**
-
-I put Fidget in charge of my **Museum of Intergalactic & Neopian Eccentricities**. He’s got a winged hourglass, a robot in pieces and very specific instructions about feeding the exhibits.
+If you’ve clicked on the Gallery button in **Cosmic Coordinates**, you’ve already seen exhibit 001. I gave that little alien Mona Lisa a much bigger frame in **M.I.N.E.**, my Museum of Intergalactic & Neopian Eccentricities.
 
 [Come see my gallery](gallery/) · [Preview the layout](gallery/mine/preview.png)
 
