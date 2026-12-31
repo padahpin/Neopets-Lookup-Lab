@@ -10,13 +10,13 @@ Check this out!! The design that I chose for my [Neopets](https://www.neopets.co
 
 ## How the pet row works
 
-I wanted Gigglehuff centered in the **My Neopets** window with enough room for the name and stats directly underneath. I kept the Neopets carousel and set the portrait to 140 pixels wide by 90 pixels tall. The picture fills that space without stretching, so a little of the background gets cropped off the top and bottom.
+I wanted Gigglehuff front and center in **My Neopets**. The carousel makes extra copies of each pet so it can loop, which is great until you have a whole row of Gigglehuffs. I hid the copies and centered the original entries, with a 140-pixel-wide portrait and four lines underneath for the name, gender and species, age, and level.
 
 ## What I put in User Info
 
 My [Cosmic Mischief Faerie](art/Faerie.png) portrait takes up the left side of the window, leaving room for my account details, shield and bio on the right. I gave my bio its own space below the links for Trades, Auctions, Neomail and Neofriend so the **Bio:** label stays visible when you scroll through the account details above it.
 
-I gave my Gallery, Shop, Neohome and Wishlist their own links in **Cosmic Coordinates** so all four icons line up with the boxes I drew. If Neopets also includes Wishlist in User Info, you can still scroll to it below the other four actions.
+My Gallery, Shop, Neohome and Wishlist each have a spot in **Cosmic Coordinates**. I hid the extra Wishlist link in User Info and the separate Shop and Neohome previews. I also made room for my NC albums along the right side of **Collections**.
 
 ## Editing the lookup
 
@@ -29,10 +29,13 @@ I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper an
 | Pet portraits, names and stats | `#userneopets` and `#bxlist` |
 | Faerie portrait, account details and bio | `#f`, `#userinfo` and `#b` |
 | Cosmic Coordinates | `#c` for all four links and `#c img` for the icons |
-| Collections and Games & Trophies | `#usercollections` and `#usertrophies` |
-| Shop, Neohome and NC Mall below the frame | `#usershop`, `#userneohome` and `#ncmall` |
+| Collections and NC albums | `#usercollections` and `#ncmall` |
+| Games & Trophies | `#usertrophies` |
+| Hidden Shop and Neohome previews | `#usershop` and `#userneohome` |
 
-The full HTML and CSS are in [userlookup.html](userlookup.html). Opening the file on its own gives you a partial preview because Neopets supplies the account information. Before replacing anything in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy of your current description and check that your changes fit within the 5,000-character limit.
+I keep the CSS at the top of [userlookup.html](userlookup.html) and my bio on the very last line. If all I want to change is what comes after **Bio:**, I can scroll straight to the bottom.
+
+Opening the file on its own gives you a partial preview because Neopets supplies the account information. Before replacing anything in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy of your current description and check that your changes fit within the 5,000-character limit.
 
 ---
 

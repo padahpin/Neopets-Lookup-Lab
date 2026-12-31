@@ -102,12 +102,15 @@ I used the same 40-pixel gap above my artwork as I did in the practice file. The
 | What I measured on the frame | Image position | Position within `#content` | Usable size |
 | --- | --- | --- | --- |
 | My Neopets | 48, 341 | 48, 381 | 864 × 154 |
-| Collections | 310, 1060 | 310, 1100 | 604 × 130 |
+| Collections | 310, 1060 | 310, 1100 | 450 × 130 |
+| NC albums | 765, 1060 | 765, 1100 | 149 × 130 |
 | Games & Trophies | 48, 1289 | 48, 1329 | 864 × 103 |
 
 For **User Info**, I placed my portrait on the left and used `#userinfo` for the account details and shield on the right. My bio sits below them in a separate `#b` block so I can edit the text after **Bio:** without changing the position of my shield.
 
-In **My Neopets**, I kept the carousel and used `object-fit: cover` on `#bxlist img` to fit Gigglehuff above the name and stats. If you’d like to see the whole square portrait, try `object-fit: contain` and compare how much space you have on either side of your pet.
+I wanted Gigglehuff to have as much room as possible in **My Neopets**, so I worked backwards from the text. Four lines at 12 pixels each take up 48 of my 154 pixels. That leaves 106 for the picture and a little breathing room. I gave the link around the picture 100 pixels of height and used `margin:-20px auto 0` on the 140-pixel square image to trim 20 pixels from the top and bottom. Try changing the top margin to `-10px` and see which part of your pet moves into view.
+
+I drew one window for **Collections**, but Neopets gives me two sections to fit inside it. I started `#usercollections` at 310 pixels, gave it 450 pixels of width and left a 5-pixel gap before my NC albums. That puts the left edge of `#ncmall` at 765 pixels. If you want a wider column for your albums, try taking 20 pixels off the width of Collections, moving the albums 20 pixels to the left and adding those 20 pixels to their width. The outside edges should stay put.
 
 ## 6. Check your lookup before saving
 
