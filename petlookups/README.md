@@ -36,7 +36,9 @@ I used my Opal wallpaper on all three lookups. These are the other three files I
 
 Pipsquitch’s Petpage saved just fine. When I went to save his lookup, Neopets flagged `border-radius` and `max-width`. I removed both from all three lookups.
 
-I could only see half a spade on either side of **Neopet** on Gigglehuff’s lookup. I’d measured the whole heading, including the space for **Send**. The title itself only had about 190 pixels to work with.
+I could only see half a spade on either side of **Neopet** on Gigglehuff’s lookup. When I inspected that heading, I found two table cells with the same class. One holds the title and the other holds the **send** link.
+
+I set the width of the title cell and let the **send** cell use the remaining space. I also had to set `width:auto` on `.contentModuleContent` because the width of the cell underneath was affecting how the browser divided up the row above it.
 
 I kept the same picture for all three headings on each lookup. For **Neopet**, I allowed 214 pixels for Gigglehuff’s spades, 226 for Pipsquitch’s pixel hearts and 206 for Zorbitelle’s stars. That leaves room for **Send** on the right. If you’re using your own artwork, measure from just outside the first symbol on the left of your title to just past the matching one on the right.
 
