@@ -1,208 +1,41 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: file: https://i.imgur.com/H3tbgyj.png; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
-<title>Pipsquitch • Petpage 01</title>
-<style>
-*{box-sizing:border-box}
-:root{color:#24143b;background:#170d2c;font:15px/1.45 "Segoe UI",Arial,sans-serif}
-body,h1,h2,p{margin:0}
-header{background:#23133e;border-bottom:3px solid #54f6ed;color:#fff}
-header div{display:flex;align-items:center;gap:16px;padding:13px 24px;max-width:1480px;margin:auto}
-header b{font:900 20px/1 "Arial Black",Arial,sans-serif;color:#ffdf6e;text-shadow:0 2px #db2087;letter-spacing:.4px}
-header span{font-weight:700}
-header small{color:#91ffe9;margin-left:auto;letter-spacing:1.5px;font-weight:800;font-size:12px}
-main{display:grid;grid-template-columns:minmax(0,1fr) 364px;gap:18px;max-width:1480px;margin:auto;align-items:start;padding:20px}
-aside,section{border:2px solid #0d041e;overflow:clip;border-radius:20px}
-section{grid-area:1/1;background:#2a164b;color:#fff}
-aside{grid-area:1/2;background:#fffafe;box-shadow:0 4px #9947ad}
-.controls{padding:20px}
-h1{font-weight:800;font-size:24px;letter-spacing:-.45px;line-height:1.2;margin:0 0 12px}
-h2{font-size:16px}
-label{font-weight:650;display:block;margin:10px 0 5px;font-size:14px}
-input,select,button,textarea{font:inherit;color:inherit}
-input,textarea,select{font-size:14px;min-width:0;width:100%;background:#fff;padding:8px;border-radius:8px;border:1px solid #bdaacc}
-textarea{resize:vertical;display:block}
-select{height:39px;padding:5px}
-button{border:2px solid #261137;border-radius:10px;font-weight:700;cursor:pointer;background:#fff6ff;color:#230934;padding:9px 12px}
-button:hover:enabled{background:#ffb9ea}
-button:disabled{opacity:.6;cursor:default}
-:focus-visible{outline:3px solid #8844d8;outline-offset:2px}
-details{border-top:1px solid #e8d9f1;padding-top:10px;margin:12px 0 0}
-summary{font-size:14px;cursor:pointer;color:#60279a;font-weight:700}
-.controls p, .controls small{font-size:13px;line-height:1.4;color:#574365}
-.controls p{margin:8px 0}
-.controls .invalid{border-color:#c10961;background:#fff0f9}
-#status{font-size:14px;font-weight:650;color:#622c8b;min-height:20px}
-#status.bad{color:#9b1452}
-#output{font:12px/1.4 Consolas,monospace;margin-top:8px}
-[hidden]{display:none!important}
-#gameInfo{color:#5c4678}
-.buttons{display:flex;align-items:stretch;gap:8px;margin:15px 0 6px}
-#copy{flex:1;background:#62ede2;font-size:16px;padding:11px 5px;box-shadow:0 3px #270e40}
-#copy:hover:enabled{background:#acfff6}
-#save{background:#ffb8dd;padding:8px;font-size:14px;box-shadow:0 3px #270e40}
-#save:hover:enabled{background:#ff94d2}
-#copy:disabled,#save:disabled{box-shadow:none;border-color:#94849f;background:#e6ddef;color:#45394a;opacity:1}
-#restore{padding:5px 8px;font-size:13px;margin-top:8px}
-.steps{border-top:1px solid #e0cfed;padding:16px 20px;background:#f3ecff;font-size:14px}
-.steps ol{padding-left:18px;margin:6px 0}
-.steps li{margin:4px 0}
-.steps p{color:#594869;font-size:13px}
-#bar{padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
-#bar b{font-size:15px}
-#bar button{color:white;padding:5px 12px;font-size:13px;background:#512777;border:1px solid #9752be;border-radius:22px}
-#bar button[aria-pressed=true]{background:#ffb5e3;color:#271134;border-color:#ffb5e3}
-#bar button:focus-visible{outline-color:#56fdf0}
-#stage{background-color:#efddff;background-position:center top;overflow:auto;padding:12px 0 14px}
-#clip{margin:auto;overflow:hidden}
-#scale{transform-origin:top left}
-#surface{display:flow-root;width:100%;color:#211435;font:12px Verdana}
-#report{padding:10px 15px;color:#cafff7;font-size:14px;background:#39205c;position:sticky;top:0;z-index:2;overflow-wrap:anywhere}
-#report b{color:#ffe287}
-@media(min-width:1080px) and (min-height:795px){aside{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
-@media(max-width:1040px){header div{padding:12px}main{display:flex;flex-direction:column;align-items:stretch;gap:14px;padding:12px}aside{display:grid;grid-template-columns:3fr 2fr}.steps{border-left:1px solid #dfcee9}.controls,.steps{padding:16px}}
-@media(max-width:650px){header span{display:none}header small{font-size:10px}main{padding:8px}aside{display:block}#bar{padding:10px}#bar button{padding:5px 9px}#bar b{font-size:13px}#stage{padding:5px 0 8px}.steps{font-size:13px}}
-</style>
-</head>
-<body>
-<header><div><b>P.A.N.I.C.</b><span>Padahpin’s Pet Pages &nbsp; / &nbsp; 01</span><small>✦ PETPAGE 01</small></div></header>
-<main>
-<aside>
-<div class="controls">
-<h1>Pipsquitch’s game room</h1>
-<p id="gameInfo">Meerca Chase II uses the original game link. Turmac Roll and Hasee Bounce open their HTML5 versions.</p>
-<details id="artExtra"><summary>Frame and wallpaper links</summary>
-<label for="frame">Pipsquitch’s 960 px frame</label><input id="frame" type="url" autocomplete="off" spellcheck="false">
-<label for="wall">Opal wallpaper</label><input id="wall" type="url" autocomplete="off" spellcheck="false">
-<p>Changing a link updates the copied code. The preview uses the art chosen above the game room.</p>
-</details>
-<details id="edit"><summary>Edit Pipsquitch’s story and captions</summary><div id="editors"></div><button id="restore" type="button">Restore original wording</button></details>
-<div class="buttons"><button type="button" id="copy" disabled>Copy Petpage code</button><button type="button" id="save" disabled>Save .txt</button></div>
-<p id="status" aria-live="polite" role="status"></p>
-<details id="manual" hidden><summary>View or select only the code</summary>
-<textarea id="output" aria-label="Petpage code only" readonly rows="8" spellcheck="false"></textarea>
-<small>Press Ctrl+C or Command+C to copy the selection.</small></details>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: file: 'self';style-src 'unsafe-inline' file: 'self';script-src 'unsafe-inline' file: 'self';connect-src 'none';base-uri 'none';form-action 'none'">
+<title>Padahpin’s Petpages &amp; Pet Lookups</title>
+<link rel="stylesheet" href="../../pet-tools/editor.css">
+</head><body data-prefix="../../" data-default="Pipsquitch/petpage">
+<header>
+<div class="shell mast">
+<div class="logo"><i aria-hidden="true">✦</i><div><strong>Neopets-Lookup-Lab</strong><small>PADAHPIN’S PETS</small></div></div>
+<nav aria-label="Choose a pet" id="choose"></nav>
 </div>
-<div class="steps"><h2>On Neopets</h2><ol>
-<li>Open <b>Edit Neopet Homepage</b> and choose <b>Edit</b> under Pipsquitch.</li>
-<li>Back up the current page. Paste the copied code into his homepage editor.</li>
-<li>Use <b>Preview Changes</b>. Check the game buttons, text, and page controls before saving.</li></ol>
-<p>Only the Imgur preview button loads an image online. The game buttons show where they go and leave Neopets closed.</p></div>
+</header>
+<main class="shell">
+<aside>
+<div id="switcher" role="group" aria-label="Which editor?"><button id="petpage">Petpage</button><button id="petlookup">Pet Lookup</button></div>
+<div class="block">
+<div class="eyebrow" id="tag"></div>
+<h1 id="title"></h1>
+<p id="target"></p>
+<div id="modes" hidden><label class="check"><input id="plain" type="checkbox">Use the version without images</label></div>
+<div class="copyrow"><button id="copy" disabled>Copy code</button><button id="save" disabled>Save .txt</button></div>
+<p id="state" role="status"></p>
+<details id="manual"><summary>Show just the code</summary>
+<textarea id="fragment" readonly rows="7" aria-label="Code for Neopets" spellcheck="false"></textarea><small>Click inside to select the code. Copy with Ctrl+C or ⌘C.</small></details>
+<details id="editor"><summary id="wordLabel">Change the wording</summary><div id="words"></div><button id="reset">Restore the original wording</button></details>
+<details id="links"><summary id="assetLabel">Image addresses</summary>
+<p>Paste the direct HTTPS link for each picture. The preview uses local artwork so you can edit offline. Any changes you make here last until you close or reload the file.</p>
+<div id="fields"></div></details>
+</div>
+<div class="foot"><strong>Before you save</strong><p id="advice"></p></div>
 </aside>
-<section aria-label="Petpage preview">
-<div id="bar"><b>PLAYER 1 &nbsp; ✦ &nbsp; Pipsquitch</b><div><button id="fit" aria-pressed="true">Fit</button> <button id="actual" aria-pressed="false">100%</button></div></div>
-<div style="background:#f3ecff;color:#2a164b;padding:10px 14px"><button type="button" id="latest">Load updated art from Imgur</button> <span id="which" role="status">Previous frame shown offline. The code uses the new PNG.</span></div>
-<div id="report" role="status" aria-live="polite"><b>Test a button</b> to see its destination here.</div>
+<section id="panel" aria-label="Offline preview">
+<div id="bar"><span><i aria-hidden="true">✦</i> <span id="view"></span></span><div><button id="fit" aria-pressed="true">Fit</button><button id="one" aria-pressed="false">100%</button></div></div>
+<div id="report" role="status">Click a button in the preview to check where it goes.</div>
 <div id="stage"><div id="clip"><div id="scale"><div id="surface"></div></div></div></div>
 </section>
 </main>
-<script>
-const {stories,urls,labels,local,links,tpl}={"stories":["Left foot on the joystick, right foot on the buttons. I headbutt START.","I hide spare arcade tokens in my fur. Gigglehuff says I jingle when I run.","I left a JubJub-sized gap by that red Negg. I forgot to measure the fluff.","I do this down the hall. Zorbitelle gives me bonus points if I miss the furniture.","You take the other end of the seesaw. We'll discuss sharing the Doughnutfruit when I land."],"urls":{"OPAL":"https://i.imgur.com/e9uM6bX.png","FRAME":"https://i.imgur.com/H3tbgyj.png"},"labels":["Start of my intro","The rest of my intro","Meerca Chase II","Turmac Roll","Hasee Bounce"],"local":{"FRAME":"art/Pipsquitch-Open.png","OPAL":"../../art/Padahpin-Opal.png"},"links":["https://www.neopets.com/games/game.phtml?game_id=500","https://www.neopets.com/games/h5game.phtml?game_id=1392","https://www.neopets.com/games/h5game.phtml?game_id=1393"],"tpl":"\u003cstyle>\nbody{background:#f0ccfe url(@OPAL@) center top repeat;}\n#pq{width:960px;height:1335px;margin:18px auto;padding:0;background:url(@FRAME@) center top no-repeat;color:#211435;text-align:left;font-size:0;line-height:0;}\n#pqnav a,#pqabout,#pqabout b,#pqabout div,#pqgames a{font-family:Arial,sans-serif;}\n#pq a{color:#211435;text-decoration:none;}\n#pq a:hover{color:#721982;text-decoration:underline;}\n#pqnav{padding:279px 0 0 30px;height:36px;text-align:left;white-space:nowrap;font-size:0;line-height:0;}\n#pqnav a{display:inline-block;vertical-align:top;width:145px;height:20px;margin:0 6px 0 0;padding:10px 0 6px;text-align:center;font-weight:bold;font-size:16px;line-height:20px;}\n#pqabout{width:510px;height:114px;padding:104px 0 0 374px;color:#211435;text-align:left;}\n#pqabout,#pqabout b,#pqabout div{font-size:18px;line-height:24px;}\n#pqabout b{color:#63269c;font-weight:bold;}\n#pqabout div{padding-top:10px;color:#211435;text-align:left;}\n#pqgames{height:305px;padding:179px 0 0 58px;font-size:0;line-height:0;text-align:left;}\n#pqgames a{display:inline-block;vertical-align:top;width:260px;height:72px;padding:233px 8px 0;margin:0 8px 0 0;font-size:17px;line-height:22px;font-weight:normal;text-align:left;}\n#pqtop{display:block;width:232px;height:47px;margin:256px auto 0;}\n\u003c/style>\n\u003cdiv id=\"pq\">\n\u003cdiv id=\"pqnav\">\u003ca href=\"https://www.neopets.com/petlookup.phtml?pet=Pipsquitch\">My Lookup\u003c/a>\u003ca href=\"https://www.neopets.com/userlookup.phtml?user=padahpin\">Padahpin\u003c/a>\u003ca href=\"https://www.neopets.com/~Gigglehuff\">Gigglehuff\u003c/a>\u003ca href=\"https://www.neopets.com/~Zorbitelle\">Zorbitelle\u003c/a>\u003ca href=\"https://www.neopets.com/browseshop.phtml?owner=padahpin\">N.O.P.E.\u003c/a>\u003ca href=\"https://www.neopets.com/gallery/index.phtml?gu=padahpin\">M.I.N.E.\u003c/a>\u003c/div>\n\u003cdiv id=\"pqabout\">\u003cb>I'm Pipsquitch!\u003c/b> @INTRO@\u003cdiv>@SECOND@\u003c/div>\u003c/div>\n\u003cdiv id=\"pqgames\">\u003ca href=\"@MEERCALINK@\" title=\"Play Meerca Chase II\">@MEERCATEXT@\u003c/a>\u003ca href=\"@TURMACLINK@\" title=\"Play Turmac Roll\">@TURMACTEXT@\u003c/a>\u003ca href=\"@HASEELINK@\" title=\"Play Hasee Bounce\">@HASEETEXT@\u003c/a>\u003c/div>\n\u003ca id=\"pqtop\" href=\"#pq\" title=\"Back to the top\">&nbsp;\u003c/a>\n\u003c/div>"};
-function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
-function compile(tpl,urls,story,links,esc){
- const slots={...urls,INTRO:esc(story[0]),SECOND:esc(story[1])};
- ['MEERCA','TURMAC','HASEE'].forEach((k,i)=>{slots[k+'LINK']=links[i];slots[k+'TEXT']=esc(story[i+2])});
- if(tpl.includes('@FRAME@')){
-  slots.MEERCATEXT=slots.MEERCATEXT.replace('sized gap by that red Negg. I forgot to measure the fluff.','sized gap<br>by that red Negg. I forgot<br>to measure the fluff.');
-  slots.TURMACTEXT=slots.TURMACTEXT.replace('the hall. Zorbitelle gives me bonus points if I miss the furniture.','the hall.<br>Zorbitelle gives me bonus points<br>if I miss the furniture.');
- }
- return tpl.replace(/@([A-Z]+)@/g,(all,key)=>{if(!slots[key])throw Error('Missing '+key);return slots[key]});
-}
-const $=id=>document.getElementById(id);
-const shadow=$('surface').attachShadow({mode:'open'});
-const fields=labels.map((text,i)=>{
- const label=document.createElement('label'),box=document.createElement('textarea');
- label.htmlFor=box.id='story'+i;label.textContent=text;
- box.rows=3;box.maxLength=320;box.value=stories[i];
- $('editors').append(label,box);return box;
-});
-$('frame').value=urls.FRAME;$('wall').value=urls.OPAL;
-$('stage').style.backgroundImage='url("'+local.OPAL+'")';
-let fit=true;
-function syncSize(){
- const scale=fit?Math.min(1,$('stage').clientWidth/960):1;
- $('scale').style.width='960px';$('scale').style.transform='scale('+scale+')';
- $('clip').style.width=960*scale+'px';$('clip').style.height=Math.ceil(1335*scale)+'px';
- $('stage').style.backgroundSize=(2400*scale)+'px auto';
- $('stage').style.backgroundPosition='center top';
-}
-function visit(evt){
- const a=evt.target.closest('a');
- if(!a)return;
- evt.preventDefault();
- if(a.dataset.to==='#pq'){
-  $('stage').scrollLeft=0;$('bar').scrollIntoView({block:'start'});
-  $('report').textContent='Back to the top · Pipsquitch’s game room';return;
- }
- const b=document.createElement('b');b.textContent=a.title||a.textContent;
- $('report').replaceChildren(b,'  →  '+a.dataset.to);
-}
-shadow.addEventListener('click',visit);
-shadow.addEventListener('auxclick',visit);
-function showPreview(texts){
- const body=compile(tpl,local,texts,links,esc).replace(/href="([^"]+)"/g,'href="#preview" data-to="$1"');
- shadow.innerHTML=body+'<style>#pq{margin:0}a:focus-visible{outline:3px dashed #690d8e;outline-offset:-3px}</style>';
- const anchors=[...shadow.querySelectorAll('a')];
- if(anchors.length!==10)throw Error('Unexpected button count');
- for(const a of anchors)if(a.title)a.setAttribute('aria-label',a.title);
- syncSize();
- const about=shadow.querySelector('#pqabout'),games=shadow.querySelectorAll('#pqgames a');
- if(about.scrollHeight>about.clientHeight+1||about.scrollWidth>about.clientWidth+1)return 'The intro reaches the signature. Shorten one of the paragraphs.';
- const i=[...games].findIndex(a=>a.scrollWidth>a.clientWidth+1||a.scrollHeight>a.clientHeight+1);
- return i<0?'':'Shorten the '+labels[i+2]+' caption to fit its window.';
-}
-function update(){
- const words=fields.map((field,i)=>field.value.replace(/\s+/g,' ').trim()||stories[i]);
- const inputs=[$('frame'),$('wall')],values=inputs.map(el=>el.value.trim());
- inputs.forEach((el,i)=>el.classList.toggle('invalid',!/^https:\/\/i\.imgur\.com\/[a-z0-9]{5,12}\.png$/i.test(values[i])));
- let error=showPreview(words);
- if(inputs.some(el=>el.classList.contains('invalid'))||values[0]===values[1])error='Use two different direct HTTPS Imgur PNG links.';
- const code=error?'':compile(tpl,{FRAME:values[0],OPAL:values[1]},words,links,esc);
- $('copy').disabled=$('save').disabled=!code;
- $('manual').hidden=!code;
- $('output').value=code;
- $('status').classList.toggle('bad',!!error);
- $('status').textContent=error||code.length.toLocaleString('en-US')+' characters before Neopets formats the code.';
-}
-function selectCode(){
- $('manual').open=true;$('output').focus();$('output').select();
-}
-$('copy').addEventListener('click',async()=>{
- const txt=$('output').value;
- if(!txt)return;
- try{await navigator.clipboard.writeText(txt)}catch(e){
-  selectCode();let success=false;try{success=document.execCommand('copy')}catch(e){}
-  if(!success){$('status').textContent='Only the code is selected. Press Ctrl+C or Command+C.';return}
- }
- $('status').textContent='Copied! Paste into Pipsquitch’s homepage editor.';
-});
-$('manual').addEventListener('toggle',()=>{if($('manual').open)selectCode()});
-$('output').addEventListener('click',selectCode);
-$('save').addEventListener('click',()=>{
- if(!$('output').value)return;
- const a=document.createElement('a');
- a.download='Pipsquitch-Petpage.txt';a.href=URL.createObjectURL(new Blob([$('output').value],{type:'text/plain;charset=utf-8'}));
- document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
-});
-for(const id of ['fit','actual'])$(id).addEventListener('click',()=>{
- fit=id==='fit';$('fit').setAttribute('aria-pressed',String(fit));$('actual').setAttribute('aria-pressed',String(!fit));syncSize()
-});
-$('restore').addEventListener('click',()=>{fields.forEach((field,i)=>field.value=stories[i]);update()});
-for(const el of [...fields,$('frame'),$('wall')])el.addEventListener('input',update);
-new ResizeObserver(syncSize).observe($('stage'));update();
-function loadUpdatedFrame(){
- const btn=$('latest'),which=$('which');
- btn.addEventListener('click',()=>{
-  const img=new Image();img.referrerPolicy='no-referrer';btn.disabled=true;which.textContent='Loading the new Petpage frame…';
-  img.onerror=()=>{btn.disabled=false;which.textContent='Couldn’t load the updated PNG. The code still uses the new link.'};
-  img.onload=()=>{local.FRAME=urls.FRAME;update();btn.hidden=true;which.textContent='Updated Petpage frame · '+img.naturalWidth+' × '+img.naturalHeight+' px'};
-  img.src=urls.FRAME;
- });
-}
-loadUpdatedFrame();
-</script>
-</body>
-</html>
+<script src="../../pet-tools/editor.js"></script>
+</body></html>

@@ -1,39 +1,53 @@
 # Pet Pages
 
-## Pipsquitch’s Petpage • P.A.N.I.C. Game Room
-
 I’d like to know how many arcade tokens Pipsquitch has stashed in his fur. Gigglehuff can hear him coming down the hall and somehow I’m still the one paying for the games.
 
-**[Copy my Petpage code](pipsquitch/petpage.html)** · [Pipsquitch’s Petpage artwork](https://i.imgur.com/H3tbgyj.png) · [Back to the Lab](../README.md)
+| [Pipsquitch](pipsquitch/preview.png) | [Zorbitelle](zorbitelle/preview.png) | [Gigglehuff](gigglehuff/preview.png) |
+| :---: | :---: | :---: |
+| [![Pipsquitch’s arcade](pipsquitch/preview.png)](pipsquitch/preview.png) | [![Zorbitelle’s field guide](zorbitelle/preview.png)](zorbitelle/preview.png) | [![Gigglehuff’s game night](gigglehuff/preview.png)](gigglehuff/preview.png) |
+| [Petpage code](pipsquitch/petpage.html) | [Open the editor](zorbitelle/copy.html) | [Open the editor](gigglehuff/copy.html) |
+| [Arcade frame](pipsquitch/art/Pipsquitch-Open.png) | [Field guide frame](zorbitelle/art/Zorbitelle-Open.png) | [Game night frame](gigglehuff/art/Gigglehuff-Open.png) |
 
-[![Pipsquitch’s Petpage artwork for the P.A.N.I.C. Game Room](https://i.imgur.com/H3tbgyj.png)](https://i.imgur.com/H3tbgyj.png)
+[Pet Lookups](../petlookups/) · [Back to the Lab](../README.md)
 
-### Where I put the code
+To use the editor, I unzip the repository and open **pets.html**. The preview uses the pictures in the folder. Under **Image addresses** I paste the direct Imgur links for the 960 px frame. I can copy the code once all the pictures have addresses.
 
-I keep a copy of the current page before I edit anything. Open [petpage.html](pipsquitch/petpage.html), choose **Copy raw file**, then go to **Edit Neopet Homepage** and click **Edit** under Pipsquitch. I paste the whole thing into his homepage editor and use **Preview Changes** before saving. [SunnyNeo’s Petpages guide](https://www.sunnyneo.com/petpages.php) shows where to find that editor.
+## Where I put the code
 
-I wanted to be able to go straight from one pet’s page to the next. The yellow **Gigglehuff** and green **Zorbitelle** buttons take you to their Petpages. **My Lookup** still takes you to Pipsquitch’s lookup and **Padahpin** takes you to mine. I put [N.O.P.E.](../shops/) and [M.I.N.E.](../gallery/) on the end.
+I open **Edit Neopet Homepage** and click **Edit** under the pet I want. I keep a copy of the old page before I replace anything. For the code above, I open the file on GitHub, choose **Copy raw file**, paste the whole thing into the homepage editor and check **Preview Changes**.
 
-### How do I get three games out of one picture?
+The pink **My Lookup** button takes me to that pet’s picture and stats. The orange **Padahpin** button takes me to my own lookup. The two in the middle take me straight to the other Petpages. I put [N.O.P.E.](../shops/) and [M.I.N.E.](../gallery/) on the end.
 
-I already had all three cabinets drawn, right down to the little **PLAY** buttons. I wanted to be able to click on Pipsquitch flying through the air after that Doughnutfruit and go straight to Hasee Bounce. I also really didn’t want to have to upload the same artwork in twelve pieces.
+## Pipsquitch • Player 1
 
-I used [one frame](https://i.imgur.com/H3tbgyj.png) for the whole room and kept the [Opal wallpaper](../art/Padahpin-Opal.png) from my lookup. Each cabinet gets its own link in `#pqgames`. The caption is the text of the link and the 233 pixels of padding above it cover the picture. Click the screen, the joystick, the button or the caption and you get the same game.
+I wanted to click on Pipsquitch flying through the air after that Doughnutfruit and go straight to Hasee Bounce. I also really didn’t want to upload twelve separate pictures for one Petpage.
 
-| Cabinet | Game guide | Neopets game ID |
+I used one 960 × 1,335 PNG for his arcade. Each cabinet gets its own link in `#pqgames`. The caption is the text of the link and the 233 pixels of padding above it cover the picture. Click the screen, the joystick, the **PLAY** button or the caption and you get the same game.
+
+| Cabinet | Game guide | Game ID |
 | --- | --- | --- |
 | Pink | [Meerca Chase II](https://www.jellyneo.net/?go=meerca_chase_2) | 500 |
 | Turquoise | [Turmac Roll, HTML5](https://www.jellyneo.net/?go=turmac_roll) | 1392 |
 | Yellow | [Hasee Bounce, HTML5](https://www.jellyneo.net/?go=hasee_bounce) | 1393 |
 
-I linked the guides here so I can find the game IDs again. The cabinets on the Petpage go to Neopets. Jeeves’ chat is part of my drawing. He’s already reviewed the security footage and I don’t think Pipsquitch is getting that skateboard back.
+I linked the guides here so I can find the game IDs again. The cabinets on his Petpage go to Neopets. The chat with Jeeves is part of the picture. I don’t think he’s getting that skateboard back.
 
-### Changing what Pipsquitch says
+## Zorbitelle • Interplanetary Explorer
 
-I left his introduction in `#pqabout` and the captions inside the three links in `#pqgames`. The signature, arcade photo and messages from Jeeves are part of the PNG. I can change the story about the tokens without having to redraw the whole room.
+I asked Zorbitelle to put together a field guide to Neopia for visitors from Nythara. I’m going to have to be a little more specific next time. I asked for a recommendation from Grundos Cafe and she came home with a passenger.
 
-For a preview while you type, download the repository from **Code → Download ZIP**, unzip it and open [pipsquitch/copy.html](pipsquitch/copy.html) in your browser. Click **Load updated art from Imgur** to see the frame I’m using now. I kept the [earlier version](pipsquitch/preview.png) for offline use. The copy button already has the new image address.
+Her three field notes take you to the **Rainbow Pool**, **Kreludor** and **Grundos Cafe**. I gave her travel log a little more room than Pipsquitch’s intro. Her whole page is 960 × 1,321 pixels, so I measured the postcards against her frame before I moved the links.
 
-Expand **Edit Pipsquitch’s story and captions** to change the wording. I left room for two short paragraphs above his signature and three lines under each game.
+## Gigglehuff • This Is Fine
 
-I use **Fit** to see the whole width and **100%** to check the alignment. The Petpage itself stays 960 pixels wide, so on a narrow screen you may need to scroll sideways. The local preview shows where a button goes without visiting Neopets. **Copy Petpage code** copies the HTML and CSS, including any text changes.
+Go count the aces in Gigglehuff’s hand. I’ll wait.
+
+I put **Food Club**, **Cheat!** and the **Stock Market** under his daily rounds. His pictures line up with Zorbitelle’s, so I could keep the same measurements for both sets of links. The 201 pixels above each caption are clickable, right down to the little arrow on the label.
+
+## How I check the fit
+
+From the main repository I choose **Code → Download ZIP**, unzip it and open [pets.html](../pets.html) in a browser. I pick a name, choose **Petpage** and open **Edit the intro and captions**. I use **Fit** for the whole page and **100%** to check the buttons. Clicking a picture in the preview shows me the address without opening Neopets.
+
+I caught a problem with Pipsquitch’s buttons on my phone. Neopets had replaced the size and line height in my `font` rule with `-blocked-`. I split the font family, size, weight and line height into separate declarations on all three pages. If you’re moving the lettering, look for `#pqnav a`. The 10 pixels above the text, 20 pixels of line height and 6 pixels below it add up to the 36 pixels I drew for each button.
+
+I keep the two intro paragraphs in `#pqabout` and the three captions in `#pqgames`. The signatures and conversations are in the PNGs. **Copy Petpage code** gives me just the HTML and CSS. If I’ve been editing, I use **Save .txt** before closing the preview.

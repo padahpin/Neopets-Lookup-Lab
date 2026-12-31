@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: file: 'self';style-src 'unsafe-inline' file: 'self';script-src 'unsafe-inline' file: 'self';connect-src 'none';base-uri 'none';form-action 'none'">
+<title>Padahpin’s Petpages &amp; Pet Lookups</title>
+<link rel="stylesheet" href="../../pet-tools/editor.css">
+</head><body data-prefix="../../" data-default="Gigglehuff/petlookup">
+<header>
+<div class="shell mast">
+<div class="logo"><i aria-hidden="true">✦</i><div><strong>Neopets-Lookup-Lab</strong><small>PADAHPIN’S PETS</small></div></div>
+<nav aria-label="Choose a pet" id="choose"></nav>
+</div>
+</header>
+<main class="shell">
+<aside>
+<div id="switcher" role="group" aria-label="Which editor?"><button id="petpage">Petpage</button><button id="petlookup">Pet Lookup</button></div>
+<div class="block">
+<div class="eyebrow" id="tag"></div>
+<h1 id="title"></h1>
+<p id="target"></p>
+<div id="modes" hidden><label class="check"><input id="plain" type="checkbox">Use the version without images</label></div>
+<div class="copyrow"><button id="copy" disabled>Copy code</button><button id="save" disabled>Save .txt</button></div>
+<p id="state" role="status"></p>
+<details id="manual"><summary>Show just the code</summary>
+<textarea id="fragment" readonly rows="7" aria-label="Code for Neopets" spellcheck="false"></textarea><small>Click inside to select the code. Copy with Ctrl+C or ⌘C.</small></details>
+<details id="editor"><summary id="wordLabel">Change the wording</summary><div id="words"></div><button id="reset">Restore the original wording</button></details>
+<details id="links"><summary id="assetLabel">Image addresses</summary>
+<p>Paste the direct HTTPS link for each picture. The preview uses local artwork so you can edit offline. Any changes you make here last until you close or reload the file.</p>
+<div id="fields"></div></details>
+</div>
+<div class="foot"><strong>Before you save</strong><p id="advice"></p></div>
+</aside>
+<section id="panel" aria-label="Offline preview">
+<div id="bar"><span><i aria-hidden="true">✦</i> <span id="view"></span></span><div><button id="fit" aria-pressed="true">Fit</button><button id="one" aria-pressed="false">100%</button></div></div>
+<div id="report" role="status">Click a button in the preview to check where it goes.</div>
+<div id="stage"><div id="clip"><div id="scale"><div id="surface"></div></div></div></div>
+</section>
+</main>
+<script src="../../pet-tools/editor.js"></script>
+</body></html>

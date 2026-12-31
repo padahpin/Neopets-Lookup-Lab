@@ -67,7 +67,17 @@ If you’ve clicked on the Gallery button in **Cosmic Coordinates**, you’ve al
 
 I FINALLY get to do **PET PAGES!!!** Pipsquitch called dibs on Player 1, so I gave him his very own arcade. If you’re wondering how a JubJub works a joystick and pushes the buttons at the same time, I’ll let him explain that one.
 
-[Pipsquitch’s Petpage](petpages/) · [P.A.N.I.C. Game Room artwork](https://i.imgur.com/H3tbgyj.png) · [Grab my Petpage code](petpages/pipsquitch/petpage.html)
+Zorbitelle packed a paint brush for her trip to the Rainbow Pool. Gigglehuff’s kitchen is on fire and he’s more concerned with whether or not Pipsquitch is cheating.
+
+[See all three Petpages and their code](petpages/) · [Pipsquitch](petpages/pipsquitch/preview.png) · [Zorbitelle](petpages/zorbitelle/preview.png) · [Gigglehuff](petpages/gigglehuff/preview.png)
+
+## Pet Lookups
+
+Of course I had to Padahfy the page you land on when you click **My Lookup** too!! I gave Pipsquitch a Player 1 pass, Zorbitelle a ticket with a ringed planet on the stub and Gigglehuff a handful of cards. I left the stats up to Neopets.
+
+[See the three Pet Lookups and their code](petlookups/) · [Pipsquitch](petlookups/pipsquitch/preview.png) · [Zorbitelle](petlookups/zorbitelle/preview.png) · [Gigglehuff](petlookups/gigglehuff/preview.png)
+
+To switch between all six, I use **Code → Download ZIP**, unzip the folder and open [pets.html](pets.html) in my browser. I can change the wording, check the links and copy just the code for the pet I’m working on.
 
 ---
 
