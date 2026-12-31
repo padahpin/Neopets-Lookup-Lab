@@ -1,6 +1,6 @@
 # Starstray · Represent The Nest
 
-[Download the Starstray member kit](https://raw.githubusercontent.com/padahpin/Neopets-Lookup-Lab/9aa5e5f09b645cecbe3b0376ecf4339d92adfc81/community/starstray/Starstray-Represent-The-Nest-v1.0.0.zip)
+[Download the Starstray member kit](https://github.com/padahpin/Neopets-Lookup-Lab/releases/download/starstray-v1.0.0/Starstray-Represent-The-Nest-v1.0.0.zip)
 
 I put all five layouts in **Starstray Studio** so you can fill in your username and your pet’s name once. When you finish the first Petpage, save a draft with that pet’s name. You can change the pet and write the next story without having to redo the links to your lookup, shop and gallery.
 
