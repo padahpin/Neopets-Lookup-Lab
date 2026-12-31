@@ -20,7 +20,9 @@ My Gallery, Shop, Neohome and Wishlist each have a spot in **Cosmic Coordinates*
 
 ## Editing the lookup
 
-I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. I figured the giant **PADAHPIN** across my banner was probably enough, so I hid the extra heading and kept the little question-mark link. I left 40 pixels for it inside `#content`. That’s the 40 I add to each measurement from the top of the artwork. If I want to move everything up or down together, I change `padding-top` on `#main`. My pet window starts 341 pixels down and 48 pixels from the left, which puts `#userneopets` at `top:381px` and `left:48px`.
+I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. I figured the giant **PADAHPIN** across my banner was probably enough, so I hid the extra heading and the little question mark above it.
+
+There are two places in my CSS where you’ll see 40 pixels. I use `padding-top` on `#main` to move the whole lookup up or down. The other 40 pixels set the artwork’s starting point inside `#content`. That’s the only one I add to my measurements. My pet window starts 341 pixels down and 48 pixels from the left, which puts `#userneopets` at `top:381px` and `left:48px`.
 
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
