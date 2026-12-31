@@ -27,6 +27,7 @@ There are two places in my CSS where you’ll see 40 pixels. I use `padding-top`
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
 | Wallpaper and illustrated frame | `body` and `#content` |
+| [Pop-Punk Paint Brush cursor](https://i.imgur.com/W9xhYuc.png) | `cursor` in `body`. I set the click point to `1 1` so I can click with the pink tip. |
 | Eight navigation buttons | `#n` |
 | Pet portraits, names and stats | `#userneopets` and `#bxlist` |
 | Faerie portrait, account details and bio | `#f`, `#userinfo` and `#b` |
