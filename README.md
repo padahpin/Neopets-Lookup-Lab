@@ -35,7 +35,9 @@ I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper an
 
 I keep the CSS at the top of [userlookup.html](userlookup.html) and my bio on the very last line. If all I want to change is what comes after **Bio:**, I can scroll straight to the bottom.
 
-Opening the file on its own gives you a partial preview because Neopets supplies the account information. Before replacing anything in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy of your current description and check that your changes fit within the 5,000-character limit.
+Opening the file on its own gives you a partial preview because Neopets supplies the account information. Before replacing anything in [Profile Settings](https://www.neopets.com/settings/profile/), save a copy of your current description.
+
+I thought I had 61 characters to spare. Neopets counted 4,939 when I pasted my code and 5,505 after formatting it for the database. I shortened the CSS so I could keep my entire bio. Leave yourself some room under the 5,000-character limit, especially if you’re adding links or pictures.
 
 ---
 

@@ -137,7 +137,7 @@ You’ll see the change when you preview a lookup that displays the standard Neo
 ## Before you save anything
 
 1. In [Profile Settings](https://www.neopets.com/settings/profile/), find **Customise Your Profile** and save a copy of your entire current description in a separate plain-text file.
-2. Paste the edited postcard code, including the style block, and check the counter against the **5,000-character limit**. Leave private information out of your message and address.
+2. Paste the edited postcard code, including the style block. Leave room under the **5,000-character limit** because Neopets can add characters when it formats your code. Keep personal details out of the message and address.
 3. Select **Preview Lookup** to check the address, link, stamp, heading and last line of the note. Make sure visitors can still see your account information and reach the site navigation and Report link. If Neopets returns an error, keep your backup while you review the message. A local preview can show you the layout but can’t test the site’s filters.
 4. Select **Save Changes** when you’re ready to publish. If you need to restore the previous version, paste your backup into the same box and save it again.
 

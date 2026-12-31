@@ -121,7 +121,7 @@ I drew one window for **Collections**, but Neopets gives me two sections to fit 
 | The artwork shows up but a window is empty | A local file can’t display your account information. If the window is empty in Preview Lookup, check the spelling of the section ID. |
 | One section overlaps the next | Check the height override, padding and `overflow: auto`. Scroll to the very last entry. |
 | Something changed after saving | Compare the saved description with your backup. Test the last rule you added on its own and check the filter message. |
-| The last few lines vanished | Check the 5,000-character counter. Whitespace, links and image addresses count too. Trim repeated CSS before cutting anything visitors need. |
+| Neopets says my description is too long even though I pasted fewer than 5,000 characters | Look at the length **after formatting**. If it says 5,505, you need to save at least 505 characters in the formatted result. I start by grouping selectors that share the same CSS, then remove extra spaces and blank lines. |
 
 Review the [Neopets lookup rules](https://classic.support.neopets.com/hc/en-us/articles/51202419339149-What-rules-should-I-be-aware-of-when-coding-my-Userlookup-Petlookup-and-other-editable-pages) before publishing. Keep your real stats, shield, pet links, collections, trophies, Shop, Gallery, site navigation and Report link available. Check the artwork for invitations to other platforms as well, since those can appear in an image even without a link.
 
