@@ -6,15 +6,15 @@ I put all five layouts in **Starstray Studio** so you can fill in your username 
 
 ## Layout previews
 
-I used the little yellow Aisha from the sticker sheet to show you where your Neopet goes. Click any picture for a closer look.
+I used **Starstray** for the username and **Novabelle** for the pet name. Click any picture for a closer look.
 
 | User Lookup | Petpage |
 | :---: | :---: |
-| [![Starstray profile with windows for pets, a bio, collections and trophies](previews/User-Lookup.jpg)](previews/User-Lookup.jpg) | [![Starstray’s Petpage with a portrait, favorites, story and quirks](previews/Petpage.jpg)](previews/Petpage.jpg) |
+| [![Starstray’s User Lookup with Novabelle in My Neopets](previews/User-Lookup.jpg)](previews/User-Lookup.jpg) | [![Novabelle’s Petpage with her yellow and blue portrait, favorites, story and quirks](previews/Petpage.jpg)](previews/Petpage.jpg) |
 
 | Pet Lookup | Shop | Gallery |
 | :---: | :---: | :---: |
-| [![My Neopet with a rainbow paintbrush](previews/Pet-Lookup.jpg)](previews/Pet-Lookup.jpg) | [![My Shop with the burger stand and a cash register](previews/Shop.jpg)](previews/Shop.jpg) | [![My Gallery with the Dr. Sloth plushie under glass](previews/Gallery.jpg)](previews/Gallery.jpg) |
+| [![Novabelle’s Pet Lookup with a rainbow paintbrush](previews/Pet-Lookup.jpg)](previews/Pet-Lookup.jpg) | [![My Shop with the burger stand and a cash register](previews/Shop.jpg)](previews/Shop.jpg) | [![My Gallery with the Dr. Sloth plushie under glass](previews/Gallery.jpg)](previews/Gallery.jpg) |
 
 [See the Opal Sky wallpaper](art/Opal-Sky.png) · [Skip to the code](#where-the-code-goes)
 
