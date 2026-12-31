@@ -32,7 +32,7 @@ Of all the places for the little camera on my wallpaper to land, it picked my sh
 
 I wanted **Report shop** to look like a button. Neopets already has the link and the confirmation window, so I styled `#bsp-report-btn` in pink and gave it a turquoise highlight when you hover over it or tab to it.
 
-The white box above the copyright line is giving me a run for my money. I measured it at 1,080 pixels across. My entire shop is only 960 pixels wide! Clearing the backgrounds on the two banner wrappers didn’t fix it, so I’m testing the background on the surrounding page containers too. I’m leaving the copyright and footer links right where they are.
+I still have a white box above the copyright line. It’s 1,080 pixels wide and my entire shop is only 960! Neopets wouldn’t save my last attempt to get rid of it, so I put the version that saved back in [shop.html](nope/shop.html). I’m keeping my purple header and Gidget is staying exactly where she is.
 
 ### Why Gidget had a white box around her
 
