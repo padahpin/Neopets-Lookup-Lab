@@ -5,12 +5,10 @@ I’d like to know how many arcade tokens Pipsquitch has stashed in his fur. Gig
 | [Pipsquitch](pipsquitch/preview.png) | [Zorbitelle](zorbitelle/preview.png) | [Gigglehuff](gigglehuff/preview.png) |
 | :---: | :---: | :---: |
 | [![Pipsquitch’s arcade](pipsquitch/preview.png)](pipsquitch/preview.png) | [![Zorbitelle’s field guide](zorbitelle/preview.png)](zorbitelle/preview.png) | [![Gigglehuff’s game night](gigglehuff/preview.png)](gigglehuff/preview.png) |
-| [Petpage code](pipsquitch/petpage.html) | [Open the editor](zorbitelle/copy.html) | [Open the editor](gigglehuff/copy.html) |
+| [Petpage code](pipsquitch/petpage.html) | [Petpage code](zorbitelle/petpage.html) | [Petpage code](gigglehuff/petpage.html) |
 | [Arcade frame](pipsquitch/art/Pipsquitch-Open.png) | [Field guide frame](zorbitelle/art/Zorbitelle-Open.png) | [Game night frame](gigglehuff/art/Gigglehuff-Open.png) |
 
 [Pet Lookups](../petlookups/) · [Back to the Lab](../README.md)
-
-To use the editor, I unzip the repository and open **pets.html**. The preview uses the pictures in the folder. Under **Image addresses** I paste the direct Imgur links for the 960 px frame. I can copy the code once all the pictures have addresses.
 
 ## Where I put the code
 

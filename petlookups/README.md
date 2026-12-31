@@ -5,12 +5,10 @@ I gave all three of my pets their own Petpages and then clicked **My Lookup**. O
 | [Pipsquitch](pipsquitch/preview.png) | [Zorbitelle](zorbitelle/preview.png) | [Gigglehuff](gigglehuff/preview.png) |
 | :---: | :---: | :---: |
 | [![Pipsquitch’s Player 1 lookup](pipsquitch/preview.png)](pipsquitch/preview.png) | [![Zorbitelle’s travel pass](zorbitelle/preview.png)](zorbitelle/preview.png) | [![Gigglehuff’s card table](gigglehuff/preview.png)](gigglehuff/preview.png) |
-| [Open the editor](pipsquitch/copy.html) | [Open the editor](zorbitelle/copy.html) | [Open the editor](gigglehuff/copy.html) |
+| [Lookup code](pipsquitch/petlookup.html) | [Lookup code](zorbitelle/petlookup.html) | [Lookup code](gigglehuff/petlookup.html) |
 | [Without images](pipsquitch/no-images.html) | [Without images](zorbitelle/no-images.html) | [Without images](gigglehuff/no-images.html) |
 
 [Pet Pages](../petpages/) · [Back to the Lab](../README.md)
-
-To use the editor, I unzip the repository and open **pets.html**. The preview uses the pictures in the folder. Under **Image addresses** I paste the direct Imgur links for the banner, heading trim and Petpage button. I can copy the code once all the pictures have addresses.
 
 ## Where this one goes
 
