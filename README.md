@@ -67,7 +67,7 @@ If you’ve clicked on the Gallery button in **Cosmic Coordinates**, you’ve al
 
 I FINALLY get to do **PET PAGES!!!** Pipsquitch called dibs on Player 1, so I gave him his very own arcade. If you’re wondering how a JubJub works a joystick and pushes the buttons at the same time, I’ll let him explain that one.
 
-[Pipsquitch’s P.A.N.I.C. Game Room](petpages/) · [Full-size preview](petpages/pipsquitch/preview.png) · [Grab my Petpage code](petpages/pipsquitch/petpage.html)
+[Pipsquitch’s Petpage](petpages/) · [P.A.N.I.C. Game Room artwork](https://i.imgur.com/H3tbgyj.png) · [Grab my Petpage code](petpages/pipsquitch/petpage.html)
 
 ---
 
