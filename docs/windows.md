@@ -97,7 +97,7 @@ To use a font or color you liked on the postcard, copy the relevant settings int
 
 I used the [960 × 1440 frame](../art/Padahpin-Lookup-06.png) for these measurements because the wider [Opal preview](../art/Padahpin-Opal-Preview.png) includes wallpaper on both sides. Measuring from the edge of that preview would put every section too far to the right.
 
-The practice file uses `left` and `top`, while my personal lookup uses CSS Grid. I left the same 40 pixels above the artwork in the first row of the grid. Since the second row starts where the frame begins, I can use the image measurements directly as margins. For **My Neopets**, `margin:341px 0 0 48px` puts the window 341 pixels below the top of the frame, or 381 pixels below the top of `#content`.
+I used the same 40-pixel gap above my artwork as I did in the practice file. The **My Neopets** window starts 341 pixels from the top of the frame, so I added 40 and set `top` to `381px`. The left edge of the frame lines up with the left edge of `#content`, which means I can use `left:48px` exactly as I measured it.
 
 | What I measured on the frame | Image position | Position within `#content` | Usable size |
 | --- | --- | --- | --- |

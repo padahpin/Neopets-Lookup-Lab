@@ -16,11 +16,11 @@ I wanted Gigglehuff centered in the **My Neopets** window with enough room for t
 
 My [Cosmic Mischief Faerie](art/Faerie.png) portrait takes up the left side of the window, leaving room for my account details, shield and bio on the right. I gave my bio its own space below the links for Trades, Auctions, Neomail and Neofriend so the **Bio:** label stays visible when you scroll through the account details above it.
 
-I moved the Wishlist link from User Info into the fourth spot in **Cosmic Coordinates**, right beside my Gallery, Shop and Neohome.
+I gave my Gallery, Shop, Neohome and Wishlist their own links in **Cosmic Coordinates** so all four icons line up with the boxes I drew. If Neopets also includes Wishlist in User Info, you can still scroll to it below the other four actions.
 
 ## Editing the lookup
 
-I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. I left 40 pixels above the frame for the page title and links. The second row of my CSS grid starts right at the top of the frame, so I can use the measurements from my artwork as margins. For example, the pet window starts 341 pixels down and 48 pixels from the left, which gives me `margin:341px 0 0 48px` in `#userneopets`.
+I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper and centered the [960 × 1440 frame](art/Padahpin-Lookup-06.png) inside `#content`. I left 40 pixels above the frame for the page title and links. I use `#content` as the starting point for all of my measurements, so I add those 40 pixels to the distance from the top of the artwork. My pet window starts 341 pixels down and 48 pixels from the left, which puts `#userneopets` at `top:381px` and `left:48px`.
 
 | What I want to change | Where I look in [my code](userlookup.html) |
 | --- | --- |
@@ -28,7 +28,7 @@ I used my [repeating sticker design](art/Padahpin-Opal.png) for the wallpaper an
 | Eight navigation buttons | `#n` |
 | Pet portraits, names and stats | `#userneopets` and `#bxlist` |
 | Faerie portrait, account details and bio | `#f`, `#userinfo` and `#b` |
-| Cosmic Coordinates | `#c` for Gallery, Shop and Neohome, and the `wishlist` selectors under `#userinfo` |
+| Cosmic Coordinates | `#c` for all four links and `#c img` for the icons |
 | Collections and Games & Trophies | `#usercollections` and `#usertrophies` |
 | Shop, Neohome and NC Mall below the frame | `#usershop`, `#userneohome` and `#ncmall` |
 
