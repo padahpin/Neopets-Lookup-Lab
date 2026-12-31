@@ -4,7 +4,7 @@ I put Gidget in charge of selling my stuff and Fidget in charge of making sure s
 
 If you came here from my [user lookup](../README.md), you’ve already seen exhibit 001. I took the alien Mona Lisa from the Gallery button in Cosmic Coordinates and gave her a whole wing of the museum. The hourglass across from her came from my sticker pack. It already had wings.
 
-**[Full-size preview](mine/preview.png)** · [Gallery artwork](mine/art/) · [Description template](mine/gallery.html) · [Back to Gidget’s shop](../shops/)
+**[Copy my Gallery Description](mine/gallery.html)** · [Full-size preview](mine/preview.png) · [Gallery artwork](mine/art/) · [Back to Gidget’s shop](../shops/)
 
 [![Fidget and his little robot between my alien Mona Lisa and the winged hourglass. The empty Collection window is underneath them.](mine/preview.png)](mine/preview.png)
 
@@ -23,12 +23,11 @@ I put the greeting on the last line of [my description](mine/gallery.html). The 
 
 ## Getting the code
 
-1. Download the repository from **Code → Download ZIP** and unzip it. Open [gallery/mine/copy.html](mine/copy.html) in your browser. I keep my artwork in the folders beside it, so leave those together.
-2. Upload [Top.png](mine/art/Top.png), [Extend.png](mine/art/Extend.png) and [Bottom.png](mine/art/Bottom.png) to Imgur and paste each direct PNG link into its matching field. I used the same [Opal wallpaper](../art/Padahpin-Opal.png) as my lookup and shop, so that one’s already in there.
-3. Pick a greeting and switch between **Empty**, **1 row** and **5 rows**. I used numbered stars so I could count how many items fit across the window.
-4. Save a copy of your current description. Click **Copy Gallery Description** and paste what it copies into **Gallery Description**. The button leaves the preview, sample items and scripts on your computer.
+Save a copy of your current description first. Open [gallery.html](mine/gallery.html), click **Copy raw file** and paste the whole thing into **Gallery Description**. I’ve included the three pieces of the museum and the same [Opal wallpaper](../art/Padahpin-Opal.png) I use on my lookup and shop.
 
-I use [gallery.html](mine/gallery.html) to show where everything goes. The three `art/` paths in that file are local. The copy button puts your image links in those spots and counts the characters before Neopets formats the code.
+If you’d like to see what else Fidget has to say, download the repository from **Code → Download ZIP**, unzip it and open [gallery/mine/copy.html](mine/copy.html) in your browser. Keep the folders together so the preview can find the artwork.
+
+I gave Fidget five greetings. Pick one, then try **Empty**, **1 row** or **5 rows** to see how much room the collection takes up. I used numbered stars so I could count the items across each row. **Copy Gallery Description** copies the code with your chosen greeting and leaves the sample items and preview controls behind.
 
 ## Why I have a picture that’s one pixel tall
 
