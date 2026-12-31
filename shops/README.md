@@ -36,7 +36,7 @@ I wanted **Report shop** to look like a button. Neopets already has the link and
 
 I went looking for a problem with the bottom of my shop and ended up at the in-stream video. Of course I did. The box measured 1,080 pixels across and my entire shop is only 960!
 
-I found both `#nl-instream-video` and `.nl-instream-video` in [SunnyNeo’s shop layouts](https://sunnyneo.com/shoplayouts.php). My [in-stream version](nope/instream.html) collapses that space, including any video in it. I kept my purple header, the Report shop button and the copyright links. I’ve checked this one in a local mockup. [shop.html](nope/shop.html) is still the copy I know saved on Neopets.
+I found both `#nl-instream-video` and `.nl-instream-video` in [SunnyNeo’s shop layouts](https://sunnyneo.com/shoplayouts.php). I used just those two selectors in [my shop code](nope/shop.html) to collapse the video area. I saved it on Neopets and the white box is FINALLY gone!! My purple header, Report shop button and copyright links are all still there.
 
 ### Why Gidget had a white box around her
 
