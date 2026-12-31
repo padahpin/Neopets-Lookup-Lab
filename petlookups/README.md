@@ -27,7 +27,7 @@ I used my Opal wallpaper on all three lookups. These are the other three files I
 | Pipsquitch’s files | Where I used them |
 | --- | --- |
 | [Pipsquitch-Pass.png](pipsquitch/art/Pipsquitch-Pass.png) | The banner above his name is 760 × 184 pixels. I left 198 pixels at the top of `td.content` to allow 7 pixels above and below it. |
-| [Pipsquitch-Trim.png](pipsquitch/art/Pipsquitch-Trim.png) | The 840 × 32 strip is centered behind the section headings. Centering it keeps the space for the title in the middle, even when the boxes are different widths. |
+| [Pipsquitch-Trim.png](pipsquitch/art/Pipsquitch-Trim.png) | I centered the 840 × 32 strip behind the headings. You can see the pixel hearts on either side of **Neopet** and more of the arcade design across **Statistics** and **Description**. |
 | [Pipsquitch-Petpage.png](pipsquitch/art/Pipsquitch-Petpage.png) | This is the **My PetPage** button. The picture for his [full arcade page](../petpages/pipsquitch/art/Pipsquitch-Open.png) is in the Petpages folder. |
 
 [Zorbitelle’s artwork](zorbitelle/art/) · [Gigglehuff’s artwork](gigglehuff/art/)
@@ -35,6 +35,10 @@ I used my Opal wallpaper on all three lookups. These are the other three files I
 ## What I had to change for the lookups
 
 Pipsquitch’s Petpage saved just fine. When I went to save his lookup, Neopets flagged `border-radius` and `max-width`. I removed both from all three lookups.
+
+I could only see half a spade on either side of **Neopet** on Gigglehuff’s lookup. I’d measured the whole heading, including the space for **Send**. The title itself only had about 190 pixels to work with.
+
+I kept the same picture for all three headings on each lookup. For **Neopet**, I allowed 214 pixels for Gigglehuff’s spades, 226 for Pipsquitch’s pixel hearts and 206 for Zorbitelle’s stars. That leaves room for **Send** on the right. If you’re using your own artwork, measure from just outside the first symbol on the left of your title to just past the matching one on the right.
 
 I gave the description (`.story`) 53% of the available width and left 275 pixels for the button (`.go`). If the two won’t fit side by side, the button moves underneath the description. The sibling links (`.kin`) stay below both.
 
