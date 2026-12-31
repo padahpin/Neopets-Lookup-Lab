@@ -57,7 +57,7 @@ I used the same wallpaper for my shop and my user lookup. The frame around **The
 
 ## Gallery
 
-Fidget is the Starry Grundo I chose to look after my gallery. His picture comes from Neopets, so you won’t see an image link for him in the code like you will for Gidget in my shop. I’ve included my gallery keeper settings and the two places I had to enter his greeting to get it to show up in the speech bubble.
+Neopets provides both keeper images. In my gallery, I could use CSS to line up Fidget’s picture between the exhibits. In my shop, I wanted Gidget behind the counter, so I hid the standard shopkeeper section and put a direct link to her Neopets image in my Shop Description. That’s why only the shop code has a keeper image link.
 
 [M.I.N.E. · Museum of Intergalactic & Neopian Eccentricities](gallery/) · [Gallery code](gallery/mine/gallery.html) · [Preview](gallery/mine/preview.png)
 

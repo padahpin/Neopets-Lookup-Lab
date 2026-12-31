@@ -8,7 +8,9 @@ I had Fidget’s greeting in the speech bubble and a second copy of it going rig
 
 ## Where I put Fidget’s name and greeting
 
-I selected the **Starry Grundo** as my gallery keeper on Neopets, named him **Fidget** and checked **Transparent**. That’s where his picture comes from. In [my shop](../shops/) I had to include the link to Gidget’s picture in the code.
+I selected the **Starry Grundo** as my gallery keeper on Neopets, named him **Fidget** and checked **Transparent**. Neopets adds his picture to the gallery automatically, so all I needed to do was center it between the exhibits with CSS. If you choose a different gallery keeper, Neopets updates the picture for you.
+
+In [my shop](../shops/), I hid the standard shopkeeper section to put Gidget behind the counter. I linked to her picture on Neopets in my Shop Description, so changing shopkeepers means updating that link too.
 
 1. Save a copy of your current gallery description and keeper message.
 2. In the **keeper message** field, enter `Please don't feed the exhibits. Even if they ask.`

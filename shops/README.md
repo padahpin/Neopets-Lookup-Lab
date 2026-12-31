@@ -17,10 +17,12 @@ I put Gidget’s greeting, picture and name on the very last line so I can chang
 | If you’re changing… | What I used for Gidget |
 | --- | --- |
 | The greeting | `#talk` contains the text. I used `<br>` to put **N.O.P.E.** on its own line and `#talk b` to change the size and color. |
-| The shopkeeper | `#keeper` contains the image link. Gidget’s picture is 216 × 216 pixels. If you change the picture, update the name in `alt` as well. |
+| The shopkeeper | In `#keeper`, I linked directly to Gidget’s picture on Neopets and set it to display at 216 × 216 pixels. If you change shopkeepers, update the image address and the name in `alt` too. |
 | The name on the counter | `#plate` contains the name you see under her picture. |
 
-I had **Transparent** selected on Neopets and still ended up with a white box around Gidget. I’d included her picture directly in the HTML, so I had to change the file I was using from `753.gif` to `t_753.gif` too.
+I hid the standard shopkeeper section (`.bsp-hero`) so I could put Gidget behind the counter without having her show up twice. The **Transparent** setting applies to the picture in that hidden section. That’s why I still had a white box around Gidget until I changed the link in my Shop Description from `753.gif` to `t_753.gif`, the transparent version on `images.neopets.com`.
+
+The preview above uses an enlarged screenshot of Gidget. The shop code loads her GIF directly from Neopets.
 
 For the speech bubble I used `padding:66px 0 0 100px` on `#talk div`. The 66 pixels move the wording down. The text is centered, so adding 100 pixels of padding on the left shifts the center 50 pixels to the right.
 
