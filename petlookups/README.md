@@ -30,6 +30,8 @@ I carried Pipsquitch’s arcade into the headings with little pixel invaders. Gi
 
 The two names under the description take you to the other pets’ **lookups**. If I’m comparing Battledome stats, I’d like to get there without a detour through Food Club.
 
+Pipsquitch’s Petpage saved just fine. His lookup gave me the big red **Oops!** over `border-radius` and `max-width`. I squared off the boxes on all three lookups and gave the description 53% of the available width. If there’s no room beside it for the **My PetPage** button, the button drops underneath.
+
 ## Trying it on
 
 I download the repository with **Code → Download ZIP**, unzip it and open [pets.html](../pets.html). I pick a pet, select **Pet Lookup**, then use **Edit the description**. I can turn off the images if I just want the colors, borders and links. **Save .txt** keeps my changes when I close the file.
