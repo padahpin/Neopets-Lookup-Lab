@@ -10,7 +10,7 @@ I used the little yellow Aisha from the sticker sheet to show you where your Neo
 
 | User Lookup | Petpage |
 | :---: | :---: |
-| [![Starstray profile with windows for pets, a bio, collections and trophies](previews/User-Lookup.jpg)](previews/User-Lookup.jpg) | [![Opal’s Petpage with her portrait, favorites, story and quirks](previews/Petpage.jpg)](previews/Petpage.jpg) |
+| [![Starstray profile with windows for pets, a bio, collections and trophies](previews/User-Lookup.jpg)](previews/User-Lookup.jpg) | [![Starstray’s Petpage with a portrait, favorites, story and quirks](previews/Petpage.jpg)](previews/Petpage.jpg) |
 
 | Pet Lookup | Shop | Gallery |
 | :---: | :---: | :---: |
