@@ -20,7 +20,7 @@ The pink **My Lookup** button takes me to that pet’s picture and stats. The or
 
 I wanted to click on Pipsquitch flying through the air after that Doughnutfruit and go straight to Hasee Bounce. I also really didn’t want to upload twelve separate pictures for one Petpage.
 
-I used one 960 × 1,335 PNG for his arcade. Each cabinet gets its own link in `#pqgames`. The caption is the text of the link and the 233 pixels of padding above it cover the picture. Click the screen, the joystick, the **PLAY** button or the caption and you get the same game.
+I used one 960 × 1,335 PNG for his arcade. Each cabinet gets its own link in `#pqgames`. I made the link 233 pixels tall so you can click the screen, the joystick or the **PLAY** button. I just wanted to play Hasee Bounce without underlining an entire paragraph about a Doughnutfruit, so I moved the caption outside the link.
 
 | Cabinet | Game guide | Game ID |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ I linked the guides here so I can find the game IDs again. The cabinets on his P
 
 I asked Zorbitelle to put together a field guide to Neopia for visitors from Nythara. I’m going to have to be a little more specific next time. I asked for a recommendation from Grundos Cafe and she came home with a passenger.
 
-Her three field notes take you to the **Rainbow Pool**, **Kreludor** and **Grundos Cafe**. I gave her travel log a little more room than Pipsquitch’s intro. Her whole page is 960 × 1,321 pixels, so I measured the postcards against her frame before I moved the links.
+Click the postcards to visit the **Rainbow Pool**, **Kreludor** and **Grundos Cafe**. I gave her travel log a little more room than Pipsquitch’s intro. Her whole page is 960 × 1,321 pixels, so I measured the postcards against her frame before I moved the links.
 
 ## Gigglehuff • This Is Fine
 
