@@ -2,7 +2,7 @@
 
 Check this out!! The design that I chose for my [Neopets](https://www.neopets.com/userlookup.phtml?user=padahpin) profile utilizes separate windows for my pets, account information, collections and trophies. I used CSS to lock each section into place so I can add a pet or earn a trophy without having to edit the artwork.
 
-**[View my lookup code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Shops](shops/) · [Gallery](gallery/) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
+**[View my lookup code](userlookup.html)** · [Full-size layout](art/Padahpin-Opal-Preview.png) · [Editing notes](#editing-the-lookup) · [Shops](shops/) · [Gallery](gallery/) · [Pet Pages](petpages/) · [Make your own lookup](docs/tutorial.md) · [Next steps](docs/windows.md)
 
 [![My Opal layout with the Alien File on the left, four Cosmic Coordinates links and windows for my pets, user info, collections and trophies.](art/Padahpin-Opal-Preview.png)](art/Padahpin-Opal-Preview.png)
 
@@ -63,7 +63,13 @@ I put Fidget in charge of my **Museum of Intergalactic & Neopian Eccentricities*
 
 [Come see my gallery](gallery/) · [Preview the layout](gallery/mine/preview.png)
 
-Next up, **PET PAGES!!!**
+---
+
+## Pet Pages
+
+I FINALLY get to do **PET PAGES!!!** Pipsquitch called dibs on Player 1, so I gave him his very own arcade. If you’re wondering how a JubJub works a joystick and pushes the buttons at the same time, I’ll let him explain that one.
+
+[Pipsquitch’s P.A.N.I.C. Game Room](petpages/) · [Full-size preview](petpages/pipsquitch/preview.png) · [Grab my Petpage code](petpages/pipsquitch/petpage.html)
 
 ---
 
