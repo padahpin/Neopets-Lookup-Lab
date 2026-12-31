@@ -4,6 +4,20 @@
 
 I put all five layouts in **Starstray Studio** so you can fill in your username and your pet’s name once. When you finish the first Petpage, save a draft with that pet’s name. You can change the pet and write the next story without having to redo the links to your lookup, shop and gallery.
 
+## Layout previews
+
+I used the little yellow Aisha from the sticker sheet to show you where your Neopet goes. Click any picture for a closer look.
+
+| User Lookup | Petpage |
+| :---: | :---: |
+| [![Starstray profile with windows for pets, a bio, collections and trophies](previews/User-Lookup.jpg)](previews/User-Lookup.jpg) | [![Opal’s Petpage with her portrait, favorites, story and quirks](previews/Petpage.jpg)](previews/Petpage.jpg) |
+
+| Pet Lookup | Shop | Gallery |
+| :---: | :---: | :---: |
+| [![My Neopet with a rainbow paintbrush](previews/Pet-Lookup.jpg)](previews/Pet-Lookup.jpg) | [![My Shop with the burger stand and a cash register](previews/Shop.jpg)](previews/Shop.jpg) | [![My Gallery with the Dr. Sloth plushie under glass](previews/Gallery.jpg)](previews/Gallery.jpg) |
+
+[See the Opal Sky wallpaper](art/Opal-Sky.png) · [Skip to the code](#where-the-code-goes)
+
 ## Just the badge
 
 <img src="art/Starstray-Badge.png" alt="Starstray of The CMDnest" width="300">
